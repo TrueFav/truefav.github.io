@@ -145,7 +145,7 @@ footer {
 <a href="#privacy">プライバシー</a><a href="#continuity">保守・移行</a><a href="#license">ライセンス</a></nav></header>
 <main>
 <section id="privacy"><h1>TrueFav プライバシーポリシー</h1>
-<p>対象はTrueFav 0.18.1のブラウザ拡張、Web版・PWA、単体デモ、TrueFav MCPです。2026年12月15日作成、同月16日更新。</p>
+<p>対象はTrueFav 0.18.2のブラウザ拡張、Web版・PWA、単体デモ、TrueFav MCPです。2026年12月15日作成、同月16日更新。</p>
 <p><strong>保存したカードと検索用の記事本文は、使っているブラウザに保存します。</strong> TrueFavの開発者がライブラリを預かるサーバーはありません。クラウド同期、自動バックアップ、MCP用ファイルの自動更新、週次のリンク確認は初期設定でオフです。</p>
 <p>同期を使っていなくても、画像の表示、投稿情報の取得、リンク確認などでは外部のサイトに通信します。接続先にはIPアドレス、時刻、ブラウザ情報などが伝わる場合があります。</p>
 <h2>保存する情報と目的</h2>
@@ -186,7 +186,7 @@ footer {
 <p>取り扱いを変更する場合は対象バージョンと変更点を配布時に案内し、新しい用途で許可が必要な場合は利用前に確認します。問い合わせは入手した配布元の連絡窓口をご利用ください。公開の場にバックアップ、認証情報、個人用URLを貼らないでください。開発者は端末のライブラリの閲覧や代理削除はできません。</p>
 <p>関連資料　<a href="#continuity">開発終了時の保守方針とデータの移行</a>・<a href="#license">ライセンス</a></p></section>
 <section id="continuity"><h1>TrueFavの保守方針とデータの引っ越し</h1>
-<p>TrueFav 0.18.1で、将来の開発終了や配信停止に備えるための案内です。</p>
+<p>TrueFav 0.18.2で、将来の開発終了や配信停止に備えるための案内です。</p>
 <p><strong>手元に残すものは、ライブラリ全体のJSONLと、動作を確認したTrueFav本体の配布ZIPです。</strong> ZIPにはPCでWeb版を起動するためのファイルが入っています。個人のカードはZIPに含まれないので、JSONLも別に保存します。</p>
 <p><strong>ファイルの原本はカードと別に保管してください。</strong> JSONLにはクラウドへのリンクや旧版カードのファイル情報が入ります。原本、端末の読み取り権限、自動生成した表紙や検索情報は含まれません。旧版のコピーしかない場合は、ブラウザのデータを消す前に「ファイルを開く」（リンクを設定済みなら「端末のファイル」）から「ダウンロード」を選んで取り出します。</p>
 <h2>連携先や機能が変わったとき</h2>
@@ -220,7 +220,7 @@ footer {
 <pre><code>node mcp/server.mjs --file &quot;C:/Backup/truefav.jsonl&quot; --articles --check
 node mcp/server.mjs --file &quot;C:/Backup/truefav.jsonl&quot; --articles --memos --query &quot;旅行&quot;</code></pre>
 <h2>同期や共有を終える</h2>
-<ol><li><strong>各端末の拡張版・Web版で同期を止めます。</strong> 「設定とデータ管理」→「保存先と同期」→「接続を解除」を押します。待機中のときは、ほかの管理タブを閉じてから操作します。接続を解除しても手元のカードとクラウドのファイルは残ります。別の保存先に接続すると手元のカードや削除記録も同期の対象になります。</li><li><strong>保存先のサービスでTrueFavのアクセス許可を取り消します。</strong> クラウド上のコピーも不要なら、復元を確認した後、対象のアカウントと下記の保存場所を確かめてサービス側で削除します。ほかのアプリが使う親フォルダーは残します。ごみ箱や履歴の扱いは保存先の設定を確認します。</li><li><strong>AIへの共有も終了する場合</strong>は、AIクライアントのTrueFav設定を無効にしてMCPサーバーを停止します。「データ管理」→「MCP用ファイルの自動更新」→「自動更新を停止」を押します。権限切れや外部編集で内容を消去できない場合は専用ファイルを手動で削除します。すでにAIクライアントやサービスに渡った内容は、それぞれの履歴を確認してください。</li></ol>
+<ol><li><strong>各端末の拡張版・Web版で同期を止めます。</strong> 「設定とデータ管理」→「保存先と同期」→「接続を解除」を押します。複数のタブで開いている場合は、先に開いたTrueFavで操作するか、ほかのTrueFavのタブをすべて閉じてください。接続を解除しても手元のカードとクラウドのファイルは残ります。別の保存先に接続すると手元のカードや削除記録も同期の対象になります。</li><li><strong>保存先のサービスでTrueFavのアクセス許可を取り消します。</strong> クラウド上のコピーも不要なら、復元を確認した後、対象のアカウントと下記の保存場所を確かめてサービス側で削除します。ほかのアプリが使う親フォルダーは残します。ごみ箱や履歴の扱いは保存先の設定を確認します。</li><li><strong>AIへの共有も終了する場合</strong>は、AIクライアントのTrueFav設定を無効にしてMCPサーバーを停止します。「データ管理」→「MCP用ファイルの自動更新」→「自動更新を停止」を押します。権限切れや外部編集で内容を消去できない場合は専用ファイルを手動で削除します。すでにAIクライアントやサービスに渡った内容は、それぞれの履歴を確認してください。</li></ol>
 <h3>クラウド上で確認する場所</h3>
 <ul><li>remoteStorage は非公開の <code>/truefav/</code></li><li>Google Drive はマイドライブ内の <code>remotestorage/truefav/</code></li><li>Dropbox は専用アプリフォルダー内の <code>remotestorage/truefav/</code></li></ul>
 <p>いずれも <code>posts/</code> にカード、<code>articles/</code> に検索用本文や削除記録が入ります。手動で書き出したファイルや自動バックアップのコピーは別に残ります。</p>
@@ -232,7 +232,7 @@ node mcp/server.mjs --file &quot;C:/Backup/truefav.jsonl&quot; --articles --memo
 <p><a href="#privacy">プライバシーポリシー</a> · <a href="#license">利用条件</a></p></section>
 <section id="license"><h1>ライセンス</h1>
 <div id="assets"><h2>TrueFav の素材の利用条件</h2>
-<p>TrueFav 0.18.1 の独自コード、文書、以下の独自のデモ素材は <a href="#mit">MITライセンス</a> で利用できます。改変や商用利用、再配布の際には、著作権表示と許諾文を残してください。同梱の <code>LICENSE.txt</code> をそのまま添えると両方を残せます。</p>
+<p>TrueFav 0.18.2 の独自コード、文書、以下の独自のデモ素材は <a href="#mit">MITライセンス</a> で利用できます。改変や商用利用、再配布の際には、著作権表示と許諾文を残してください。同梱の <code>LICENSE.txt</code> をそのまま添えると両方を残せます。</p>
 <h3>MITで利用できるデモ素材</h3>
 <ul><li>デモカードの架空の文章、タグ、メモ、挿絵は <code>src/ui/demo.ts</code> にあります。部屋、海辺、文字、コーヒー、湖の挿絵はコード内のSVGで描いています。</li><li>「夕暮れの湖」は、山と空、湖面の光をプログラムで描いた無音の動画です。元の写真、外部の映像、音楽は使っていません。制作スクリプトは <code>scripts/make-demo-video.py</code>、動画は <code>public/instagram-demo.mp4</code> です。</li><li>動画の2秒地点から作った表紙は <code>src/ui/demo-cover.ts</code> にあります。MCP単体版にはこの表紙とデモカードが含まれ、動画ファイルは含まれません。</li></ul>
 <p>この説明は今回の版に同梱した素材についてのものです。0.11.2以前に同じファイル名で配布候補に入っていた動画と表紙には適用しません。</p>
@@ -567,5 +567,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 </pre></section>
-<footer>TrueFav 0.18.1　<a href="#privacy">先頭に戻る</a></footer>
+<footer>TrueFav 0.18.2　<a href="#privacy">先頭に戻る</a></footer>
 </main></body></html>
