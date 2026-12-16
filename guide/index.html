@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf7f0" />
+    <meta
+      name="description"
+      content="TrueFavで最初の1件を保存し、メモやタグで探す方法を画面付きで紹介。SNS連携、ファイルの登録、スマホからの共有、端末間の同期、バックアップと復元まで案内します。"
+    />
+    <title>TrueFavの使い方｜最初の保存から検索・同期・バックアップまで</title>
+    <link rel="canonical" href="https://truefav.github.io/guide/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TrueFav" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="TrueFavの使い方｜最初の保存から検索・同期・バックアップまで" />
+    <meta property="og:description" content="TrueFavで最初の1件を保存し、メモやタグで探す方法を画面付きで紹介。SNS連携、ファイルの登録、スマホからの共有、端末間の同期、バックアップと復元まで案内します。" />
+    <meta property="og:url" content="https://truefav.github.io/guide/" />
+    <meta property="og:image" content="https://truefav.github.io/about/preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="TrueFavで夕焼けのメモを検索。湖と山のイラストに旅のメモを添えたカード。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TrueFavの使い方｜最初の保存から検索・同期・バックアップまで" />
+    <meta name="twitter:description" content="TrueFavで最初の1件を保存し、メモやタグで探す方法を画面付きで紹介。SNS連携、ファイルの登録、スマホからの共有、端末間の同期、バックアップと復元まで案内します。" />
+    <meta name="twitter:image" content="https://truefav.github.io/about/preview.png" />
+    <meta name="twitter:image:alt" content="TrueFavで夕焼けのメモを検索。湖と山のイラストに旅のメモを添えたカード。" />
+    <link rel="icon" href="../icons/192.png" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body id="top">
+    <header>
+      <a class="brand" href="../" lang="en"
+        ><img width="34" height="34" src="../icons/192.png" alt="" />TrueFav<span>.</span></a
+      >
+      <nav aria-label="サイト内のリンク">
+        <a href="../about/">TrueFavとは</a>
+        <a class="open" href="../">Web版を開く <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <p class="label" lang="en">User guide</p>
+          <h1>TrueFavの使い方</h1>
+          <p>気になるページを1件、保存しましょう。<br />登録不要で、ブラウザに保存できます。</p>
+          <a class="demo" href="../index.html?demo=1">サンプル24件で試す <span aria-hidden="true">→</span></a>
+        </div>
+        <svg class="book" viewBox="0 0 340 210" fill="none" aria-hidden="true">
+          <defs>
+            <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+              <circle cx="3" cy="3" r="1.3" fill="#dfd4bf" />
+            </pattern>
+          </defs>
+          <ellipse cx="175" cy="111" rx="151" ry="96" fill="url(#dots)" />
+          <g transform="rotate(-7 170 114)" stroke-linejoin="round" stroke-linecap="round">
+            <path
+              fill="#dcd0bd"
+              d="M35 63Q85 41 165 78Q232 41 293 65L310 180Q230 162 172 194Q100 165 28 181Z"
+            />
+            <path
+              fill="#b85338"
+              stroke="#873f32"
+              stroke-width="2"
+              d="M38 53Q102 33 167 70Q235 34 292 54L304 170Q227 157 166 186Q109 157 26 170Z"
+            />
+            <g stroke="#b69c80" stroke-width="1.7" fill="#f0e6d3">
+              <path d="M44 47L32 163Q107 149 167 181Q227 148 297 164L286 47Q227 29 167 63Q111 29 44 47Z" />
+              <path fill="#fffdf8" d="M50 36Q109 18 167 56L167 175Q111 139 39 155Z" />
+              <path fill="#fffcf3" d="M167 56Q222 19 280 36L290 155Q228 138 167 175Z" />
+            </g>
+            <path d="M242 33L245 81L256 70L268 78L264 33Q254 31 242 33" fill="#d86d50" />
+            <path
+              fill="#d76c51"
+              d="M101 99C88 89 72 76 82 65Q92 54 103 70Q116 58 124 70C132 84 110 96 101 99Z"
+            />
+            <path
+              d="M66 114Q99 108 140 124M66 129Q105 125 124 135M189 68Q211 57 229 56M189 85Q212 74 231 73M189 104Q225 87 269 92M189 122Q228 105 270 111M189 140Q214 129 243 128"
+              stroke="#cebfa8"
+              stroke-width="4"
+            />
+            <path d="M203 136L204 185L216 175L228 180L226 129Z" fill="#7b9172" />
+          </g>
+          <path
+            d="M29 25V51M16 38H42M314 142V158M306 150H322"
+            stroke="#c96a46"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+          <path fill="#dca34f" d="M298 22Q298 39 314 41Q298 43 298 60Q295 44 282 41Q296 38 298 22Z" />
+        </svg>
+      </div>
+      <div class="layout">
+        <nav id="contents" aria-label="目次">
+          <p>目次</p>
+          <ol>
+            <li><a href="#save">最初の1件を保存</a></li>
+            <li><a href="#search">整理と検索</a></li>
+            <li><a href="#social">SNS連携</a></li>
+            <li><a href="#files">ファイルの登録</a></li>
+            <li><a href="#mobile">スマホから共有</a></li>
+            <li><a href="#sync">端末間の同期</a></li>
+            <li><a href="#backup">バックアップと復元</a></li>
+          </ol>
+        </nav>
+        <div class="chapters">
+          <section id="save">
+            <h2>最初の1件を保存する</h2>
+            <div class="pair">
+              <div>
+                <ol class="steps">
+                  <li>保存したいページのURLをコピーし、<a href="../">Web版</a>を開きます。</li>
+                  <li>
+                    <strong>「URLを貼り付ける」</strong
+                    >を押します。すでにカードがあれば「URLを追加」を選びます。
+                  </li>
+                  <li>
+                    URLとタイトルを入力します。「自分のメモ」に、後から思い出せる言葉を添えてみましょう。
+                  </li>
+                  <li><strong>「保存する」</strong>を押すと、一覧にカードが1枚増えます。</li>
+                </ol>
+                <aside>
+                  <strong>例えば、行ってみたい喫茶店なら</strong>
+                  <p>
+                    タイトルは「週末の喫茶店めぐり」、メモは「次は窓側の席へ」。店名を忘れても「窓側」で探せます。
+                  </p>
+                </aside>
+              </div>
+              <figure>
+                <a href="./save.png" aria-label="URLを追加する画面を拡大"
+                  ><img
+                    src="./save.png"
+                    width="944"
+                    height="1680"
+                    alt="喫茶店のページのURL、タイトル、概要、自分のメモを入力した保存前の画面"
+                /></a>
+                <figcaption>画像を押すと拡大できます</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section id="search">
+            <h2>メモやタグで整理して探す</h2>
+            <p>
+              一覧の検索欄に「窓側」と入力してみましょう。タイトルやメモのほか、取り込み済みの記事本文からも検索できます。
+            </p>
+            <ul>
+              <li>
+                <strong>メモを書き足す</strong
+                >　カードの鉛筆ボタンを押し、「自分のメモ」を編集して「保存する」を押します。
+              </li>
+              <li>
+                <strong>タグでまとめる</strong
+                >　カードのタグ欄の「＋」から「行きたい」などを追加し、保存します。サイドバーの「マイタグ」から同じタグのカードを絞り込めます。
+              </li>
+            </ul>
+            <figure class="wide">
+              <a href="./search.png" aria-label="記事本文の検索結果を拡大"
+                ><img
+                  loading="lazy"
+                  src="./search.png"
+                  width="1047"
+                  height="863"
+                  alt="ネルドリップで検索し、記事「駅から歩ける、朝の喫茶店5軒」の本文中に一致した一節が表示された例"
+              /></a>
+              <figcaption>
+                <a href="../index.html?demo=1">デモ</a
+                >で「ネルドリップ」を選んだ例。デモの変更は再読み込みで元に戻ります。
+              </figcaption>
+            </figure>
+            <details>
+              <summary>記事本文を検索できないときは？</summary>
+              <p>
+                Web版でURLを貼り付けても、記事本文は取り込みません。Chrome拡張で対象の記事を開き、右クリックから「このページをTrueFavに保存」を選びます。取得した本文は、<a
+                  href="#sync"
+                  >同期</a
+                >や<a href="#backup">バックアップの取り込み</a>でWeb版にも移せます。
+              </p>
+            </details>
+          </section>
+          <section id="social">
+            <h2>SNSの投稿を保存する</h2>
+            <h3>Web版でリンクを残す</h3>
+            <p>
+              XやBlueskyなどの投稿で共有メニューを開き、リンクをコピーします。Web版に<a href="#save"
+                >URLを貼り付けて保存</a
+              >します。投稿者名や本文が足りなければ、カードの鉛筆ボタンから書き足せます。
+            </p>
+            <p>
+              <a href="#mobile">スマホから共有</a
+              >したときにリンクだけが届くこともあります。スマホでスクリーンショットの文字をコピーできる場合は、必要な部分を「投稿本文」に貼り付けて保存できます。
+            </p>
+            <p>
+              画像も残す場合は、編集画面で「画像を選ぶ」を押します。画像を添付しても本文は自動入力されません。同期中は添付画像も送られるので、不要な部分を切り取ってから添付してください。
+            </p>
+            <h3>Chrome拡張で「いいね」などをきっかけに保存する</h3>
+            <ol class="steps">
+              <li>
+                拡張版の「設定とデータ管理」から<strong>「SNS連携」</strong>を開き、使うサイトと保存のきっかけを選びます。
+              </li>
+              <li>
+                対象サイトのタブを再読み込みします。例えばXでは、初期設定で投稿に「いいね」すると保存の確認画面が開きます。
+              </li>
+              <li>内容を確認して「保存する」を押します。SNSの操作はそのサイトにも反映されます。</li>
+            </ol>
+            <aside>
+              Web版と拡張版は同じブラウザでも保存場所が別です。両方で同じカードを使うなら、<a href="#sync"
+                >同じ保存先に接続</a
+              >します。
+            </aside>
+          </section>
+          <section id="files">
+            <h2>ファイルのリンクを登録する</h2>
+            <ol class="steps">
+              <li>
+                Google
+                Drive、Dropbox、OneDriveのいずれかで、保存したいファイルのリンクをコピーします。フォルダーではなく、個別のファイルを選びます。
+              </li>
+              <li>
+                一覧の<strong>「ファイルを追加」</strong>にリンクを貼り付けます。後から探しやすいタイトルやメモを入力します。
+              </li>
+              <li>
+                <strong>「リンクを登録」</strong
+                >を押します。一覧で「ファイル」を選ぶと、ファイルのカードだけが並びます。
+              </li>
+            </ol>
+            <p>リンクの登録にクラウド接続は不要です。原本の読み取りや共有設定の変更も行いません。</p>
+            <details>
+              <summary>表紙や検索情報を作るには？</summary>
+              <p>
+                「表紙と検索情報を作る（任意）」でリンク先と同じファイルを選びます。対応する画像やPDFなどから作った表紙や検索情報は、そのブラウザだけに保存されます。別の端末では必要に応じて作り直してください。
+              </p>
+            </details>
+            <details>
+              <summary>手元の原本をGoogle Driveに保存するには？</summary>
+              <p>
+                Google
+                Driveに接続し、「ファイルを追加」→「Driveにアップロード」で原本を選びます。「Driveに保存して登録」を押したときにマイドライブに保存します。カードを削除してもDriveの原本は残ります。
+              </p>
+            </details>
+          </section>
+          <section id="mobile">
+            <h2>スマホの共有メニューから保存する</h2>
+            <p>
+              共有したいページを開いて、リンクを1件ずつ送ります。TrueFavで内容を確認し、<strong>「保存する」</strong>を押すと一覧に加わります。共有先に出てこない場合は、リンクをコピーして<a
+                href="#save"
+                >直接貼り付ける</a
+              >方法も使えます。
+            </p>
+            <details open>
+              <summary>Androidで共有先に追加する</summary>
+              <ol class="steps">
+                <li>Chromeで<a href="../">Web版</a>を開き、メニューからアプリとしてインストールします。</li>
+                <li>インストールしたTrueFavを一度開きます。</li>
+                <li>対応するブラウザやSNSで「共有」から「TrueFav」を選びます。</li>
+              </ol>
+            </details>
+            <details>
+              <summary>iPhone・iPadでショートカットを作る</summary>
+              <ol class="steps">
+                <li>
+                  Safariで<a href="../">Web版</a
+                  >を開きます。左上のメニューから「設定とデータ管理」→「共有と保存」→「URLをコピー」を選びます。
+                </li>
+                <li>
+                  「ショートカット」アプリで「TrueFavに保存」を作成します。「共有シートに表示」を有効にし、URLとテキストを受け取るようにします。
+                </li>
+                <li>
+                  「入力からURLを取得」で共有されたURLを取り出し、リストの先頭の1件を「URLエンコード」で一度だけ変換します。
+                </li>
+                <li>
+                  「テキスト」に手順1の文字列を貼り、末尾の
+                  <code>#share=</code> の直後に変換結果の変数を挿入します。間に空白や改行は入れません。
+                </li>
+                <li>
+                  「URLを開く」にこのテキストを渡します。次からは共有メニューで「TrueFavに保存」を選びます。
+                </li>
+              </ol>
+              <p>
+                Safariとホーム画面に追加したWeb版では、保存場所が分かれる場合があります。いつも同じ環境で開くか、同じ保存先に接続してください。
+              </p>
+            </details>
+          </section>
+          <section id="sync">
+            <h2>スマホとPCで同期する</h2>
+            <p>同じカードを複数の端末で使う場合に設定します。1台だけで使うなら接続は不要です。</p>
+            <aside>
+              <strong>初めて接続する前に</strong>
+              <p>
+                既存のカード、メモ、記事本文、添付画像、ゴミ箱、削除記録も同期されます。大切なデータがある場合は、先に各端末で<a
+                  href="#backup"
+                  >バックアップ</a
+                >を取ってください。ファイルの原本は同期されません。
+              </p>
+            </aside>
+            <div class="pair">
+              <div>
+                <ol class="steps">
+                  <li>
+                    「設定とデータ管理」→<strong>「保存先と同期」</strong>を開きます。スマホでは左上のメニューから進めます。
+                  </li>
+                  <li>Google DriveやDropboxなど、使いたい保存先を選び、接続ボタンを押して許可します。</li>
+                  <li>もう一方の端末で、同じ保存先と同じアカウントに接続します。</li>
+                  <li>両方の一覧を開いたまま、片方で追加したメモがもう片方に表示されるか確認します。</li>
+                </ol>
+              </div>
+              <figure>
+                <a href="./sync.png" aria-label="保存先と同期の設定画面を拡大"
+                  ><img
+                    loading="lazy"
+                    src="./sync.png"
+                    width="1056"
+                    height="1328"
+                    alt="保存先と同期でDropboxを選び、接続前の注意点を確認している画面"
+                /></a>
+                <figcaption>Dropboxを選んだ接続前の画面</figcaption>
+              </figure>
+            </div>
+            <details>
+              <summary>変更が反映されないときは？</summary>
+              <p>
+                同じブラウザで複数のタブを開いている場合は、最初に開いたタブで「保存先と同期」→「今すぐ同期」を試してください。認証期限が切れているときは、編集中のメモを保存してから再接続します。
+              </p>
+            </details>
+          </section>
+          <section id="backup">
+            <h2>バックアップと復元</h2>
+            <p>
+              機種変更やブラウザのデータ消去の前に、復元用のファイルを手元に残します。同期していても削除はほかの端末に伝わります。
+            </p>
+            <h3>書き出す</h3>
+            <p>
+              「設定とデータ管理」→「データ管理」→<strong>「本文を含めてバックアップ」</strong>を選びます。ダウンロードした
+              <code>.jsonl</code>
+              ファイルは暗号化されていません。メモや添付画像も入るので、自分だけが見られる場所に保管します。
+            </p>
+            <h3>取り込む</h3>
+            <p>
+              新しい環境の「データ管理」から<strong>「ファイルを選んで取り込む」</strong>を押し、保存したファイルを選びます。件数を確認して取り込み、移行先でカードとメモを確認してから古い環境を片付けます。
+            </p>
+            <details>
+              <summary>間違って削除したカードを戻すには？</summary>
+              <p>
+                ゴミ箱に移してから30日以内なら、サイドバーの「ゴミ箱」でカードの「復元」を押します。ゴミ箱のカードはバックアップの対象外なので、残したいものは書き出す前に復元します。完全に削除したカードはゴミ箱から戻せません。
+              </p>
+            </details>
+          </section>
+          <div class="finish">
+            <a href="#contents">目次に戻る ↑</a
+            ><a class="open" href="../">Web版を開く <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <strong lang="en">TrueFav.</strong>
+      <a href="../about/">TrueFavとは</a>
+      <a href="../about/#faq">よくある質問</a>
+      <a href="../privacy.html#privacy">プライバシーポリシー</a>
+      <a href="#top">ページ上部へ ↑</a>
+    </footer>
+  </body>
+</html>

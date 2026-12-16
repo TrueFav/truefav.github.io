@@ -272,6 +272,11 @@ h2 {
 #features h2 span {
   display: inline-block;
 }
+.guide-link {
+  display: inline-block;
+  margin-top: 24px;
+  font-weight: 600;
+}
 ol {
   list-style: none;
   display: grid;
@@ -419,6 +424,12 @@ body[data-preview] .brand img {
     max-width: 95%;
   }
 }
+@media (max-width: 840px) {
+  nav a[href='#features'],
+  nav a[href='#faq'] {
+    display: none;
+  }
+}
 @media (max-width: 760px) {
   header {
     padding: 18px 0;
@@ -431,11 +442,7 @@ body[data-preview] .brand img {
     height: 28px;
     margin-right: 6px;
   }
-  nav a[href='#features'],
-  nav a[href='#faq'] {
-    display: none;
-  }
-  nav a[href='#developers'] {
+  nav a:not(.open) {
     font-size: 12px;
   }
   .guides {
@@ -506,9 +513,12 @@ body[data-preview] .brand img {
     font-size: 13px;
   }
 }
-@media (max-width: 450px) {
+@media (max-width: 510px) {
   .open {
     display: none;
+  }
+  nav {
+    gap: 14px;
   }
 }
 @media (max-width: 360px) {
