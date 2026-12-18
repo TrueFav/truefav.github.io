@@ -375,16 +375,22 @@
               >が使えます。
             </p>
             <p>
-              まず、Web版の<a href="https://chatgpt.com/plugins">ChatGPTのプラグイン</a>で「追加」→「カスタム
-              MCP サーバーを追加」が選べるか確認します。アカウントやワークスペースによっては使えません。
+              共有を始める前に、Web版のChatGPTでカスタムMCPサーバーを追加できるか確認してください。すでにTrueFavに「AI接続コードを発行」が表示されている方は、<a
+                href="#ai-code"
+                >許可画面を開く手順（初回・再接続）</a
+              >へ進んでください。
             </p>
             <aside>
-              <strong>接続には2種類のコードを使います</strong>
+              <strong>2種類のコードの貼り付け先</strong>
               <p>
-                クラウド接続用のワンタイムコードはTrueFavの元のタブに、AI接続コードはMCPサーバーの許可画面に入力します。どちらも発行から10分間有効です。<strong
-                  >チャットには貼らないでください。</strong
-                >
+                <strong>クラウド接続用のワンタイムコード</strong>は、Google
+                DriveやDropboxへの接続後に、元のTrueFavのタブに貼り付けます。
               </p>
+              <p>
+                <strong>AI接続コード</strong
+                >は、ChatGPTから開く「AIに共有を許可しますか？」の画面に貼り付けます。
+              </p>
+              <p>どちらも発行から10分間有効です。<strong>チャットには貼らないでください。</strong></p>
             </aside>
             <details>
               <summary>共有する前に確認することは？</summary>
@@ -432,21 +438,40 @@
                 対象件数を確認し、「共有を開始」を押します。「すべてのカード」の場合は、確認画面で共有範囲をもう一度確認してから「OK」を押します。次の手順で接続先を使うため、このタブは開いたままにします。
               </li>
             </ol>
-            <h3>Web版のChatGPTに登録する</h3>
+            <h3 id="ai-code">Web版のChatGPTで許可画面を開く</h3>
+            <p>
+              TrueFavのタブを開いたまま、<a
+                href="https://chatgpt.com/plugins"
+                target="_blank"
+                rel="noopener noreferrer"
+                >ChatGPTのプラグイン</a
+              >を開きます。アカウントやワークスペースによっては使えません。
+            </p>
+            <p><strong>初回接続</strong>　「追加」→「カスタム MCP サーバーを追加」を選びます。</p>
             <ol class="steps">
               <li>
-                ChatGPTの「カスタム MCP サーバーを追加」で、名前を「TrueFav
-                MCP」、接続タイプを「サーバーURL」にします。今度はTrueFavに表示された<strong
+                名前を「TrueFav MCP」、接続タイプを「サーバーURL」にして、TrueFavに表示された<strong
                   >末尾に <code>/mcp</code> が付いたURL</strong
                 >を貼り付けます。
               </li>
               <li>
-                認証は「OAuth」、詳細設定は「動的クライアント登録（DCR）」を選びます。接続先と注意事項を確認し、「プラグインとして作成」→「TrueFav
-                MCP に進む」を選びます。
+                認証は「OAuth」、詳細設定は「動的クライアント登録（DCR）」を選び、接続先と注意事項を確認して「プラグインとして作成」を押します。
+              </li>
+            </ol>
+            <p>
+              <strong>再接続</strong>　登録済みの「TrueFav
+              MCP」→「設定」を開き、接続するアカウントの「…」→<strong>「再接続」</strong>を選びます。
+            </p>
+            <p>どちらも「TrueFav MCP に進む」が表示されたら押します。</p>
+            <h3>AI接続コードを貼り付ける（初回・再接続共通）</h3>
+            <ol class="steps">
+              <li>
+                <strong>「AIに共有を許可しますか？」</strong
+                >の画面で、サーバーのURLとアプリ名を確認します。「認証の戻り先」が
+                <code>chatgpt.com</code> であることも確認してください。
               </li>
               <li>
-                TrueFavに戻って<strong>「AI接続コードを発行」</strong>を押します。「AIに共有を許可しますか？」の画面でサーバーのURLとアプリ名を確認します。認証の戻り先が
-                <code>chatgpt.com</code> であることも確認し、ここにAI接続コードを入力します。
+                TrueFavのタブで<strong>「AI接続コードを発行」</strong>を押してコードをコピーします。許可画面に戻り、<strong>「TrueFavで発行したAI接続コード」</strong>欄に貼り付けます。チャットには貼らないでください。発行から10分を過ぎたら新しいコードを発行してください。
               </li>
               <li>
                 保存依頼も受け取る場合は、ここでも「書き込みの依頼も許可する」を選びます。「接続を許可」を押し、プラグイン詳細の「チャットで試す」から「TrueFavで『AI用』タグのカードを探して。タイトルを教えて」と聞いてみましょう。
