@@ -304,6 +304,21 @@ li p,
 details p {
   color: #5d544b;
 }
+#truefav-mcp {
+  padding: clamp(40px, 6vw, 68px) 0;
+  border-top: 1px solid var(--line);
+}
+#truefav-mcp h2 {
+  margin: 18px 0;
+}
+#truefav-mcp p:not(.label) {
+  max-width: 52em;
+  color: #514944;
+}
+#mcp-terms {
+  margin-top: 32px;
+  scroll-margin-top: 24px;
+}
 #faq {
   display: grid;
   grid-template-columns: 38% auto;
