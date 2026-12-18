@@ -257,6 +257,7 @@ small {
   color: #716450;
 }
 #features,
+.mcp-intro,
 #faq,
 footer {
   padding: 68px 0;
@@ -304,14 +305,58 @@ li p,
 details p {
   color: #5d544b;
 }
+.mcp-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.94fr;
+  gap: 8%;
+  align-items: center;
+}
+#memory {
+  margin: 18px 0;
+}
+#mcp p + p {
+  margin-top: 12px;
+}
+#mcp figure {
+  margin: 0;
+  padding: clamp(24px, 3vw, 44px);
+  background: #fffdf7;
+  border: 1px solid var(--line);
+  box-shadow: 6px 6px #bdcfc2;
+}
+#mcp figcaption {
+  font-size: 14px;
+  color: var(--red);
+  font-weight: bold;
+}
+#mcp blockquote {
+  margin: 16px 0 22px;
+  text-wrap: balance;
+  font:
+    bold clamp(18px, 1.6vw, 22px)/1.8 'Yu Mincho',
+    'Noto Serif CJK JP',
+    serif;
+}
+#mcp figure p {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: #5d544b;
+  font-size: 14px;
+}
 #truefav-mcp {
   padding: clamp(40px, 6vw, 68px) 0;
   border-top: 1px solid var(--line);
 }
-#truefav-mcp h2 {
-  margin: 18px 0;
+#truefav-mcp article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
-#truefav-mcp p:not(.label) {
+#truefav-mcp article a {
+  margin: auto 0 0;
+  padding-top: 15px;
+}
+#truefav-mcp p {
   max-width: 52em;
   color: #514944;
 }
@@ -391,6 +436,7 @@ article a,
   font-size: 15px;
 }
 body[data-preview] nav,
+body[data-preview] .summary a,
 body[data-preview] .actions,
 body[data-preview] small {
   display: none;
@@ -500,8 +546,13 @@ body[data-preview] .brand img {
     margin: auto;
   }
   #features,
+  .mcp-intro,
   #faq {
     padding: 44px 0;
+  }
+  .mcp-intro {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
   ol {
     grid-template-columns: 1fr;

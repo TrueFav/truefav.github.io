@@ -381,7 +381,7 @@ footer strong {
   margin-right: auto;
   font-size: 25px;
 }
-@media (max-height: 460px) {
+@media (max-height: 510px) {
   #contents {
     position: static;
   }

@@ -11,7 +11,7 @@
     <meta name="theme-color" content="#faf7f0" />
     <meta
       name="description"
-      content="TrueFavは、SNSの投稿や作品、Web記事と、Google Drive・Dropbox・OneDriveのファイルへのリンクをまとめて整理できるアプリです。メモや記事の一節から探せます。登録不要のデモで試せます。"
+      content="TrueFavは、SNSの投稿や作品、Web記事、クラウドのファイルへのリンクをまとめて整理できるアプリです。メモや記事の一節から検索。MCPでAIとつなぐと、自分で選んだ作品や情報源をもとに相談できます。"
     />
     <title>TrueFavとは｜SNSの投稿・Web記事・クラウドのファイルをまとめて整理</title>
     <link rel="canonical" href="https://truefav.github.io/about/" />
@@ -19,7 +19,7 @@
     <meta property="og:site_name" content="TrueFav" />
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:title" content="TrueFavとは｜SNSの投稿・Web記事・クラウドのファイルをまとめて整理" />
-    <meta property="og:description" content="TrueFavは、SNSの投稿や作品、Web記事と、Google Drive・Dropbox・OneDriveのファイルへのリンクをまとめて整理できるアプリです。メモや記事の一節から探せます。登録不要のデモで試せます。" />
+    <meta property="og:description" content="TrueFavは、SNSの投稿や作品、Web記事、クラウドのファイルへのリンクをまとめて整理できるアプリです。メモや記事の一節から検索。MCPでAIとつなぐと、自分で選んだ作品や情報源をもとに相談できます。" />
     <meta property="og:url" content="https://truefav.github.io/about/" />
     <meta property="og:image" content="https://truefav.github.io/about/preview.png" />
     <meta property="og:image:type" content="image/png" />
@@ -28,7 +28,7 @@
     <meta property="og:image:alt" content="TrueFavで夕焼けのメモを検索。湖と山のイラストに旅のメモを添えたカード。" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="TrueFavとは｜SNSの投稿・Web記事・クラウドのファイルをまとめて整理" />
-    <meta name="twitter:description" content="TrueFavは、SNSの投稿や作品、Web記事と、Google Drive・Dropbox・OneDriveのファイルへのリンクをまとめて整理できるアプリです。メモや記事の一節から探せます。登録不要のデモで試せます。" />
+    <meta name="twitter:description" content="TrueFavは、SNSの投稿や作品、Web記事、クラウドのファイルへのリンクをまとめて整理できるアプリです。メモや記事の一節から検索。MCPでAIとつなぐと、自分で選んだ作品や情報源をもとに相談できます。" />
     <meta name="twitter:image" content="https://truefav.github.io/about/preview.png" />
     <meta name="twitter:image:alt" content="TrueFavで夕焼けのメモを検索。湖と山のイラストに旅のメモを添えたカード。" />
     <link rel="icon" href="../icons/192.png" />
@@ -52,6 +52,7 @@
           <h1 id="intro">あの<em>「好き」</em>を、<br />もう一度。</h1>
           <p class="summary">
             SNSで見つけた作品も、旅先の記事も。<br />クラウドの資料と一緒に整理して、<br />メモや記事の一節から探せます。
+            <br /><a href="#mcp">集めた「好き」を、AIとの相談にも。</a>
           </p>
           <div class="actions">
             <a class="primary" href="../index.html?demo=1">デモを試す <span aria-hidden="true">→</span></a>
@@ -150,7 +151,7 @@
           <li>
             <h3>自分の言葉を添える</h3>
             <p>
-              「週末に行きたい」とメモしたり、「旅」「喫茶店」のようにタグを付けたり。サイトをまたいで整理できます。
+              保存するときに「旅」「喫茶店」とタグを付けて、気に入った理由をひと言。サイトをまたいで整理できます。
             </p>
           </li>
           <li>
@@ -164,39 +165,65 @@
           >画面で見る、TrueFavの使い方 <span aria-hidden="true">→</span></a
         >
       </section>
-      <section id="truefav-mcp" aria-labelledby="cloud-memory">
-        <p class="label" lang="en">TrueFav MCP</p>
-        <h2 id="cloud-memory">クラウドでつなぐ、TrueFav MCP</h2>
-        <p>
-          「保存した喫茶店の中に、静かに本を読めそうなところはある？　そう思った理由と、元の記事のリンクも教えて。」
-          TrueFav MCPを使うと、自分で集めた情報をもとにAIに相談できます。
-        </p>
-        <div class="guides">
-          <article>
-            <h3>見せたいカードを選ぶ</h3>
+      <div id="mcp">
+        <section class="mcp-intro" aria-labelledby="memory">
+          <div>
+            <p class="label" lang="en">TrueFav MCP</p>
+            <h2 id="memory">好みを、ひと言で<br />言えなくても。</h2>
             <p>
-              クラウド連携を使うときは、通常の同期とは別にGoogle
-              DriveかDropboxに接続します。指定したマイタグのカードから検索用のファイルを作り、自分のクラウドに保存します。メモやファイルのリンクを含めるかも選べます。
+              「どんな旅が好き？」と聞かれると、少し迷う。でも、行ってみたいと思って保存した場所なら、いくつもある。
             </p>
-          </article>
-          <article>
-            <h3>PCを閉じたあとも相談できる</h3>
             <p>
-              接続を許可したAIが質問に応じて検索すると、サーバーがクラウドから情報を読み、結果をAIに返します。初期設定は読み取り専用です。書き込みを許可しても、旅程をメモに残すときは自分で内容を確認し、承認します。
+              TrueFavを<strong>AIの外部記憶</strong>として使うと、新しい会話でも、そんなお気に入りから相談を始められます。いつも頼りにしている書き手の記事も、まとめて探してもらえます。
             </p>
-          </article>
-        </div>
-        <p>
-          <strong>クラウド経由のAI連携は開発版の機能です。</strong>現在公開中のWeb版ではまだ使えません。
-          <a href="#mcp-terms">TrueFav MCPの利用条件</a>と<a href="../privacy.html#privacy"
-            >プライバシーポリシー</a
-          >をご確認ください。
-        </p>
-        <h3 id="mcp-terms">TrueFav MCPの利用条件</h3>
-        <p>
-          共有する権利のある情報だけを選び、接続するAIの利用条件やデータの扱いを確認してください。AIからの変更は内容を確認し、必要なものだけを承認してください。利用はいつでも接続解除で停止できます。
-        </p>
-      </section>
+            <p>
+              行き先が決まったら、旅の計画をAIにまとめてもらって、URLのないメモとして保存。メモも共有すれば、次はその続きから相談できます。
+            </p>
+          </div>
+          <figure>
+            <figcaption>「旅」のマイタグを付けたら、こんな相談を</figcaption>
+            <blockquote>
+              「旅」に集めた投稿を見て。私が行きたくなる場所に、どんな共通点がある？
+              そう思った理由を、元の投稿のリンクと一緒に教えて。
+            </blockquote>
+            <p>
+              共有するカードはマイタグで選べます。初期設定は読み取り専用。メモを見せるか、AIから保存の依頼を受け取るかは、それぞれ自分で決められます。
+            </p>
+          </figure>
+        </section>
+        <section id="truefav-mcp" aria-labelledby="cloud-memory">
+          <h2 id="cloud-memory">TrueFav MCPのつなぎ方</h2>
+          <div class="guides">
+            <article>
+              <h3>ChatGPTとクラウドでつなぐ</h3>
+              <p>
+                通常の同期とは別に、選んだカードの検索用ファイルを自分のGoogle
+                DriveかDropboxに保存します。PCを閉じたあとも、許可したAIが検索すると、TrueFavのサーバーがファイルを読んで結果を返します。
+              </p>
+              <p>AIからの保存依頼はTrueFavで1件ずつ確認し、承認したものだけを反映します。</p>
+              <a href="../guide/#cloud-mcp">Web版のChatGPTとつなぐ手順 <span aria-hidden="true">→</span></a>
+            </article>
+            <article>
+              <h3>PCのファイルでつなぐ</h3>
+              <p>
+                PCにTrueFav MCPを用意すると、CodexやClaude
+                Desktopから、そのPCに書き出したカードを検索できます。記事本文も共有できるので、保存した記事を読み比べたいときにも使えます。
+              </p>
+              <a href="../guide/#mcp">PCでローカル版を設定する手順 <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+          <p>
+            どちらの方法でも、検索結果は接続先のAIサービスに送られる場合があります。
+            <a href="#mcp-terms">TrueFav MCPの利用条件</a>と<a href="../privacy.html#privacy"
+              >プライバシーポリシー</a
+            >をご確認ください。
+          </p>
+          <h3 id="mcp-terms">TrueFav MCPの利用条件</h3>
+          <p>
+            共有する権利のある情報だけを選び、接続するAIの利用条件やデータの扱いを確認してください。AIからの変更は内容を確認し、必要なものだけを承認してください。利用はいつでも接続解除で停止できます。
+          </p>
+        </section>
+      </div>
       <section id="faq" aria-labelledby="questions">
         <h2 id="questions">よくある質問</h2>
         <div>
