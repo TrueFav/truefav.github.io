@@ -184,7 +184,7 @@
             <p>
               On your computer, open
               <a
-                href="https://chromewebstore.google.com/detail/truefav/fccbmenenimjnpoimmbdpjmdbelmikeo?hl=en"
+                href="https://chromewebstore.google.com/detail/truefav/fccbmenenimjnpoimmbdpjmdbelmikeo?hl=en&amp;utm_source=truefav_guide&amp;utm_medium=referral&amp;utm_campaign=chrome_extension"
                 target="_blank"
                 rel="noopener noreferrer"
                 >TrueFav in the Chrome Web Store</a
@@ -310,6 +310,11 @@
                 from the web app’s own storage. Select <strong>Show more</strong> to continue.
               </p>
               <p>
+                With both apps on <strong>0.19.5 or later</strong>, the list shows which cards are missing
+                from the extension library. For cards in both libraries, it shows which fields differ, such as
+                notes, tags, images, article text or the time the card was saved or updated.
+              </p>
+              <p>
                 If anything is missing or different, review both libraries before importing or syncing again.
                 TrueFav also stops if the web app has changes waiting to sync, cards in Trash, active AI
                 sharing, or original files or local file links saved by an older version.
@@ -336,6 +341,11 @@
               After a fresh install of TrueFav for Chrome 0.19.4 or later, the first time you open the
               extension library you’ll see <strong>Choose your social sites</strong>. Only X is on by default.
               Opening the library does not request additional access. Upgrades keep your existing settings.
+            </p>
+            <p>
+              In 0.19.5 or later, select <strong>Review social sites</strong> in the update notice. If saving
+              fails, check site access in Social sites, reload the affected tabs and select
+              <strong>Check status again</strong>. Some browsers cannot verify X tabs.
             </p>
             <p>
               Choose from X, pixiv, YouTube, Bluesky, misskey.io, TikTok, Niconico Video, Niconico Seiga and
@@ -535,6 +545,25 @@
               <strong>Update now</strong>. Approving a note does not automatically make it searchable if it
               falls outside your sharing settings.
             </p>
+
+            <details>
+              <summary>Can AI see the whole pixiv artwork?</summary>
+              <p>
+                Turn on “Give AI links to view pixiv artwork” when you choose what to share in the cloud or
+                set up automatic updates on your PC. Only shared artwork gets a phixiv link alongside the
+                original URL. To change this setting, disconnect cloud sharing or stop local updates, then set
+                up sharing again.
+              </p>
+              <p>
+                Try asking “Look at this artwork and tell me how much of the image you can see.” Some AI apps
+                may be redirected to pixiv or see only a title or a cropped preview.
+              </p>
+              <p>
+                This option is off by default. When AI opens the link, phixiv, a third-party service, receives
+                the artwork ID. To share an image directly, use local MCP on your PC with an attachment you
+                have permission to share. Cloud AI sharing excludes attachments.
+              </p>
+            </details>
             <details id="split" open>
               <summary>Split large libraries into files</summary>
               <p>
