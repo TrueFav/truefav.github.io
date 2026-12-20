@@ -106,10 +106,13 @@
             </svg>
             <div>
               <strong id="privacy-promise">내가 저장한 즐겨찾기는 내 손에.</strong>
-              <p>
-                카드와 메모는 이 브라우저에서 저장하고 검색합니다. TrueFav 서버에는 카드와 메모의 내용을
-                저장하지 않습니다.
-              </p>
+              <ul>
+                <li>카드와 메모는 브라우저에 저장합니다. TrueFav 서버에는 사본을 보관하지 않습니다.</li>
+                <li>
+                  사이트 운영이 끝나도 <a href="../../guide/ko/#backup">내보낸 메모</a>는 읽을 수 있습니다.
+                </li>
+                <li>누구나 <a href="#developers">공개된 소스 코드</a>로 개발을 이어 갈 수 있습니다.</li>
+              </ul>
               <details>
                 <summary>동기화나 AI 공유를 사용하면 어떻게 되나요?</summary>
                 <p>
@@ -354,6 +357,18 @@
             <a href="../../guide/ko/#backup">백업</a>해 두세요. 파일 원본은 동기화되지 않습니다.
           </p>
         </details>
+        <details id="continuity">
+          <summary>TrueFav 서비스가 종료돼도 저장한 내용을 읽을 수 있나요?</summary>
+          <p>
+            네. 미리 <a href="../../guide/ko/#backup">백업을 내보내세요</a>. 사이트에 접속하지 않아도 JSONL
+            파일을 텍스트 편집기로 열면 메모와 URL을 읽을 수 있습니다. 저장한 글의 본문도 보관하려면 내보낼 때
+            본문을 포함하세요.
+          </p>
+          <p>
+            링크된 페이지나 외부 이미지는 원래 사이트에서 삭제되면 볼 수 없을 수 있습니다. 파일 원본은 따로
+            보관하세요.
+          </p>
+        </details>
         <details>
           <summary>개발자에게 어떤 정보가 전달되나요?</summary>
           <p>
@@ -379,6 +394,10 @@
       <section id="developers" aria-labelledby="dev">
         <p class="label">오픈 소스</p>
         <h2 id="dev">TrueFav 확장하기</h2>
+        <p>
+          TrueFav가 직접 작성한 코드는 MIT 라이선스로 공개합니다. 개발이 중단돼도 누구나 코드를 수정하고
+          재배포할 수 있습니다.
+        </p>
         <p>
           TrueFav는 플러그인을 추가할 수 있도록 설계되었습니다. 직접 빌드할 때 새로운 저장 출처나 라이브러리
           기능을 추가하고 테스트를 실행해 보세요. 개발자 가이드는 일본어로 제공됩니다.

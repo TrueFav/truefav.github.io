@@ -106,9 +106,15 @@
             </svg>
             <div>
               <strong id="privacy-promise">Your favorites stay with you.</strong>
-              <p>
-                Save and search in your browser. TrueFav does not store your cards or notes on its servers.
-              </p>
+              <ul>
+                <li>Your browser stores your cards and notes. TrueFav’s servers don’t keep a copy.</li>
+                <li>
+                  You can read <a href="../../guide/en/#backup">exported notes</a> even if this site closes.
+                </li>
+                <li>
+                  Anyone can keep developing TrueFav with the <a href="#developers">open source code</a>.
+                </li>
+              </ul>
               <details>
                 <summary>What changes with sync or AI?</summary>
                 <p>
@@ -356,6 +362,18 @@
             <a href="../../guide/en/#backup">backup</a>. Original files don’t sync.
           </p>
         </details>
+        <details id="continuity">
+          <summary>Could I still read my notes if TrueFav shut down?</summary>
+          <p>
+            Yes. <a href="../../guide/en/#backup">Export a backup</a> in advance. You can open the JSONL file
+            in a text editor to read your notes and URLs without this site. Include saved article text in the
+            export if you want to keep it too.
+          </p>
+          <p>
+            Linked pages and external images may disappear if the original site removes them. Keep separate
+            copies of the original files.
+          </p>
+        </details>
         <details>
           <summary>What does the developer receive?</summary>
           <p>
@@ -380,6 +398,10 @@
       <section id="developers" aria-labelledby="dev">
         <p class="label">Open source</p>
         <h2 id="dev">Build on TrueFav</h2>
+        <p>
+          We release TrueFav’s own code under the MIT license. Anyone can modify and redistribute it, even if
+          we stop maintaining it.
+        </p>
         <p>
           TrueFav has a plug-in architecture. Add a source or a library feature to your own build, then run
           the tests. The developer guides are in Japanese.

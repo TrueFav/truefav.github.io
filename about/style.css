@@ -259,6 +259,17 @@ small {
   line-height: 1.5;
   margin-bottom: 5px;
 }
+.privacy-note ul {
+  padding-inline-start: 1.15em;
+  margin: 8px 0 4px;
+  text-wrap: pretty;
+}
+.privacy-note li + li {
+  margin-top: 4px;
+}
+.privacy-note li::marker {
+  color: #46766b;
+}
 .privacy-note details {
   border: 0;
   padding: 0;

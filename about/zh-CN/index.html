@@ -107,7 +107,11 @@
             </svg>
             <div>
               <strong id="privacy-promise">你的收藏，由你保管。</strong>
-              <p>卡片和笔记在此浏览器中保存和搜索。TrueFav 服务器不会保存其中的内容。</p>
+              <ul>
+                <li>卡片和笔记保存在浏览器中，TrueFav 服务器不留存副本。</li>
+                <li>即使官网关闭，你也能阅读<a href="../../guide/zh-CN/#backup">事先导出的笔记</a>。</li>
+                <li><a href="#developers">源代码公开</a>，任何人都能接手开发。</li>
+              </ul>
               <details>
                 <summary>开启同步或 AI 共享后会怎样？</summary>
                 <p>同步时，浏览器将卡片和笔记直接发送到你自己的云端存储空间，无需经过 TrueFav 服务器。</p>
@@ -342,6 +346,15 @@
             >。原文件不会同步。
           </p>
         </details>
+        <details id="continuity">
+          <summary>如果 TrueFav 停止服务，我还能查看保存的内容吗？</summary>
+          <p>
+            可以。请提前<a href="../../guide/zh-CN/#backup">导出备份</a
+            >。即使无法访问官网，用文本编辑器打开本地的 JSONL
+            文件，仍然能查看笔记和网址。如果还想保留已保存的文章正文，请在导出时选择包含正文。
+          </p>
+          <p>如果原网站删除了网页或外部图片，你可能就无法再查看这些内容。请另行保管原始文件。</p>
+        </details>
         <details>
           <summary>开发者会收到哪些信息？</summary>
           <p>
@@ -366,6 +379,7 @@
       <section id="developers" aria-labelledby="dev">
         <p class="label">开源</p>
         <h2 id="dev">参与 TrueFav 开发</h2>
+        <p>TrueFav 自行编写的代码以 MIT 许可证发布。即使我们停止维护，任何人仍可修改和再分发这些代码。</p>
         <p>
           TrueFav
           采用插件架构。你可以在自己的构建版本中添加新的内容来源或收藏库功能，然后运行测试。开发者指南目前为日语版。

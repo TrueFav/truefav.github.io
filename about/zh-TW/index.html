@@ -107,7 +107,11 @@
             </svg>
             <div>
               <strong id="privacy-promise">你的收藏，由你保管。</strong>
-              <p>卡片和筆記都在這個瀏覽器中儲存和搜尋。TrueFav 伺服器不會儲存其中的內容。</p>
+              <ul>
+                <li>卡片和筆記儲存在瀏覽器中，TrueFav 伺服器不保留副本。</li>
+                <li>就算官網關閉，你也能閱讀<a href="../../guide/zh-TW/#backup">事先匯出的筆記</a>。</li>
+                <li><a href="#developers">原始碼公開</a>，任何人都能接手開發。</li>
+              </ul>
               <details>
                 <summary>開啟同步或 AI 分享後會怎樣？</summary>
                 <p>同步時，瀏覽器會將卡片和筆記直接傳送到你自己的雲端儲存空間，不會經過 TrueFav 伺服器。</p>
@@ -341,6 +345,15 @@
             >。原始檔案不會同步。
           </p>
         </details>
+        <details id="continuity">
+          <summary>如果 TrueFav 停止服務，我還能查看儲存的內容嗎？</summary>
+          <p>
+            可以。請先<a href="../../guide/zh-TW/#backup">匯出備份</a
+            >。即使無法連上官網，仍能用文字編輯器開啟手邊的 JSONL
+            檔案，查看筆記和網址。若也想保留已儲存的文章內文，請在匯出時選擇包含內文。
+          </p>
+          <p>如果原網站移除了網頁或外部圖片，你可能就無法再查看這些內容。請另外保管原始檔案。</p>
+        </details>
         <details>
           <summary>開發者會收到哪些資料？</summary>
           <p>
@@ -365,6 +378,9 @@
       <section id="developers" aria-labelledby="dev">
         <p class="label">開放原始碼</p>
         <h2 id="dev">一起擴充 TrueFav</h2>
+        <p>
+          TrueFav 自行撰寫的程式碼以 MIT 授權條款釋出。即使我們停止維護，任何人仍可修改並重新散布這些程式碼。
+        </p>
         <p>
           TrueFav
           採用外掛架構。你可以在自己的版本裡加入新的資料來源或收藏庫功能，再執行測試。開發者指南以日文撰寫。
