@@ -2,8 +2,8 @@
 // カードの内容や共有 URL、認証の応答はここに保存しない。
 const scope = self.registration.scope;
 const prefix = 'truefav:' + scope + ':';
-const cacheName = prefix + "7af8ef9ad8c0bdfaa081";
-const assets = ["index.html","assets/index-HpmDd6AC.js","assets/index-JHRIEtCR.css","assets/pdf-reader.js","assets/pdf-worker.js","manifest.webmanifest","icons/180.png","icons/192.png","icons/512.png","privacy.html"].map((path) => new URL(path, scope).href);
+const cacheName = prefix + "508acfc06ab19de82d8c";
+const assets = ["index.html","assets/index-Bv5zy7o5.js","assets/index-CZaoiXlq.css","assets/pdf-reader.js","assets/pdf-worker.js","manifest.webmanifest","icons/180.png","icons/192.png","icons/512.png","privacy.html"].map((path) => new URL(path, scope).href);
 const index = new URL('index.html', scope).href;
 const shareTarget = new URL('share-target', scope).href;
 
@@ -19,6 +19,10 @@ self.addEventListener('install', (event) =>
 // 初回インストールや更新の検出だけでは、開いている画面の版を切り替えない。
 // 同じホストにある別のサイトからのメッセージでも更新を開始しない。
 self.addEventListener('message', (event) => {
+  if (event.data === 'truefav:site-icons') {
+    event.ports[0]?.postMessage(true);
+    return;
+  }
   if (event.data !== 'truefav:apply-update' || event.source?.type !== 'window') return;
   const page = new URL(event.source.url);
   page.search = page.hash = '';
@@ -68,6 +72,24 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   url.hash = '';
+
+  // 画像としてのみ表示する。配信先への転送時もCookieや参照元は送らず、アプリには保存しない。
+  if (
+    req.destination === 'image' &&
+    req.mode === 'no-cors' &&
+    url.protocol === 'https:' &&
+    url.href === url.origin + '/favicon.ico' &&
+    url.origin !== self.location.origin
+  ) {
+    event.respondWith(
+      fetch(req, {
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+        cache: 'force-cache',
+      }),
+    );
+    return;
+  }
 
   // 認証後の画面を開くときも、配信元へのリクエストには認証用のパラメーターを含めない。
   if (req.mode === 'navigate') url.search = '';
