@@ -91,5 +91,95 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/guide/zh-TW/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/guide/en/" />
   </url>
+  <url>
+    <loc>https://truefav.github.io/migrate/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/migrate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/migrate/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/migrate/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/migrate/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/migrate/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/migrate/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/migrate/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/migrate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/migrate/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/migrate/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/migrate/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/migrate/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/migrate/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/migrate/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/migrate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/migrate/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/migrate/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/migrate/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/migrate/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/migrate/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/migrate/zh-CN/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/migrate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/migrate/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/migrate/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/migrate/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/migrate/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/migrate/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/migrate/zh-TW/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/migrate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/migrate/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/migrate/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/migrate/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/migrate/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/migrate/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/videos/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/videos/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/videos/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/videos/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/videos/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/videos/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/videos/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/videos/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/videos/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/videos/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/videos/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/videos/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/videos/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/videos/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/videos/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/videos/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/videos/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/videos/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/videos/zh-CN/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/videos/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/videos/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/videos/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/videos/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/videos/en/" />
+  </url>
+  <url>
+    <loc>https://truefav.github.io/videos/zh-TW/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://truefav.github.io/videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truefav.github.io/videos/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://truefav.github.io/videos/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://truefav.github.io/videos/zh-CN/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://truefav.github.io/videos/zh-TW/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truefav.github.io/videos/en/" />
+  </url>
   <url><loc>https://truefav.github.io/privacy.html</loc></url>
 </urlset>
