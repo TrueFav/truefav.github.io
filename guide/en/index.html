@@ -219,13 +219,28 @@
             </p>
             <p>
               Select the pin at the top right of any card to keep it at the top of your library. Select it
-              again to unpin. If you pin several cards, those matching your search and filters appear at the
-              top in the order you pinned them, newest first.
+              again to unpin. In My tags, use the pin beside a tag. Cards still need to match your search and
+              filters.
             </p>
-            <p>
-              Library pins stay on this device, separate from links pinned in the sidebar or on new tabs. They
-              are excluded from sync, backups and AI sharing. Pins in the demo are temporary.
-            </p>
+
+            <details id="pin-order">
+              <summary>Reorder pins and use them on other devices</summary>
+              <p>
+                Drag a pin to move it. With two or more pins, select <strong>↕</strong> beside the card count
+                or the My tags heading. Drag items or use the up and down buttons. Cards hidden by filters
+                keep their positions.
+              </p>
+              <p>
+                Starting with 0.21.5, syncing a profile automatically syncs pinned cards and tags in order.
+                Pinning does not change what you share with AI. Pins in the demo are temporary.
+              </p>
+              <p>
+                For the usual sort order in this browser, turn off
+                <strong>General → Show pinned cards first</strong>. It is on by default. Turning it off keeps
+                your pins.
+              </p>
+            </details>
+
             <p>
               On desktop, select “Hide sidebar” above the list to make more room for cards. Select “Show
               sidebar” to bring your tags back. Each browser remembers this choice.
@@ -360,11 +375,10 @@
                 </li>
               </ul>
               <p>
-                Each library keeps its own searches and pinned tags. In 0.19.6 or later, selecting the option
-                for JSONL or offline HTML also saves search terms, which can contain personal information.
-                Automatic backups have a separate option. You can opt in when copying cards from the web app
-                if both versions support it. Sync and AI sharing exclude searches and pins. Permission to
-                search file data is never saved.
+                Saved searches stay in each library. They are excluded from sync and AI sharing. Search terms
+                can contain personal information, so choose separately whether to include them in JSONL or
+                offline HTML files, automatic backups and copies from the web app to the extension. Permission
+                to search file data is never saved. Pinned tags are saved separately.
               </p>
             </details>
             <details>
@@ -490,9 +504,13 @@
                 beside a link to edit its tags, or choose a saved search to open the results in your library.
               </li>
               <li>
-                Pin links you use often. Pinned links, including those from 0.20.0, appear first when they
-                match your filters. Select a link to open it in a new tab. Use your library for file cards and
-                notes without a URL.
+                Starting with 0.21.5, the sidebar uses the same pins as your library. On the first run,
+                previously pinned links are added after your library pins, skipping duplicates. Links open in
+                a new tab. Pinned notes open in TrueFav. Use the library for file cards.
+              </li>
+              <li>
+                To change which pins you see here, use
+                <strong>Advanced → Sidebar → Show pinned cards in the sidebar</strong>. This is on by default.
               </li>
             </ol>
             <p>
@@ -601,7 +619,7 @@
               extension 0.20.0, searches still open in your library.
             </p>
             <p>
-              In <strong>TrueFav New Tab 1.1.2</strong>, press <strong>Tab</strong> after opening a new tab to
+              In <strong>TrueFav New Tab 1.1.3</strong>, press <strong>Tab</strong> after opening a new tab to
               move to the search box. If you start typing right away, Chrome uses the address bar.
             </p>
             <p>
@@ -613,11 +631,21 @@
               settings unchanged.
             </p>
             <p>
-              Links pinned in the sidebar are hidden by default. To show them, open
-              <strong>Advanced → Sidebar → Show pinned links on new tabs</strong> in the main extension and
-              turn the option on. In 0.20.0, look under General → Side panel. To restore your previous new tab
-              page, disable only TrueFav New Tab in Chrome’s extension manager.
+              With the main extension 0.21.5 and TrueFav New Tab 1.1.3 or later, you can show pins from Main
+              in library order. Turn on <strong>Advanced → Sidebar → Show pinned cards on new tabs</strong> in
+              the main extension. This is off by default.
             </p>
+            <p>
+              If you enabled this in an earlier version, only your previously pinned links appear. To show
+              more, turn on <strong>Include synced links and notes alongside previously pinned links</strong>.
+              New Tab receives link titles and URLs, plus note titles and identifiers for opening them. Note
+              bodies and file cards are excluded.
+            </p>
+            <p>
+              To restore your previous new tab page, disable only TrueFav New Tab in Chrome’s extension
+              manager.
+            </p>
+
             <h3>Choose your usual library</h3>
             <p>
               With version 0.19.2 or later on both sides, the official web app can open the store extension’s
@@ -711,7 +739,8 @@
             <p>
               The web app stops syncing in this profile and removes the verified local copies without using
               Trash. It also clears its undo history for past AI changes to those cards. Automatic backups and
-              records of earlier permanent deletions remain.
+              records of earlier permanent deletions remain. Pins are not compared. In 0.21.5 and later, pin
+              records stay in the web app. Check that the extension has the pins you need.
             </p>
             <p>
               The extension becomes your default library. The removal doesn’t sync. Your extension, cloud and
@@ -1421,6 +1450,18 @@
               used by cards and notes, attached images, article text and indexes, file covers and search data,
               and automatic backups. It includes Trash. The space freed by removal can differ.
             </p>
+            <details id="pin-backup">
+              <summary>Back up pins and their order</summary>
+              <p>
+                Starting with 0.21.5, JSONL, offline HTML, encrypted backups and automatic backups include
+                pinned cards and tags in order, even the names of pinned tags with no cards. Copying cards
+                from the web app to the extension also includes pins when both are on 0.21.5 or later.
+              </p>
+              <p>
+                Restoring keeps your existing pins and appends new ones in their saved order. Duplicates and
+                missing or trashed cards are skipped. You can still restore older files without pin data.
+              </p>
+            </details>
             <h3>Create a password-protected backup</h3>
             <p>
               Select <strong>Backups &amp; data → Create encrypted backup</strong> and set a separate password
