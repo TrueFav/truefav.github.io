@@ -944,8 +944,8 @@
               </li>
               <li>
                 Choose how long the copy stays searchable from the last successful update. The default is
-                seven days. New connections on the official server also offer 30 or 90 days. After 90 days
-                without an update, reconnect.
+                seven days. Connections to the official server also offer 30 or 90 days. After 90 days without
+                an update, reconnect.
               </li>
               <li>
                 Check the number of cards and size, then start sharing. Keep the TrueFav tab open. Wait for a
@@ -1039,40 +1039,36 @@
             <details>
               <summary>Can AI see the whole pixiv artwork?</summary>
               <p>
-                Starting with 0.20.4, viewing links are off by default when you set up a new cloud connection
-                or automatic updates on your PC. To include them, select “Give AI links to view pixiv artwork”
-                before you start sharing. This choice is independent of the cover setting.
+                In AI integration, open <strong>Edit sharing settings</strong> and select “Give AI links to
+                view pixiv artwork”. Search results and card details will include the original URL and a
+                viewing page (<code>phixivUrl</code>).
               </p>
               <p>
-                Your existing connections and sharing choices stay the same. While connected to the cloud,
-                look for <strong>“Viewing links for pixiv are on.”</strong> under AI integration.
+                To provide a direct image link, also select <strong>First image URL (phixiv)</strong> and
+                choose “Apply changes”. Both options are off by default and separate from library covers.
               </p>
               <p>
-                Your saved cards, library and regular sync still use the original pixiv URL. Only when AI
-                finds a shared artwork in an MCP search or requests its details does it receive a phixiv
-                viewing link (<code>phixivUrl</code>) alongside the original URL.
+                Check the card’s sharing preview for <code>phixivImageUrl</code>. If you saved only the
+                artwork URL, hid the cover or chose a custom cover, AI gets only the viewing page alongside
+                the original link.
               </p>
               <p>
-                Try asking “Look at this artwork and tell me how much of the image you can see.” Some AI apps
-                may be redirected to pixiv or see only a title or a cropped preview.
+                Try asking “Open the first image and describe what you can see.” When AI opens the link,
+                phixiv receives the artwork ID. For image links it also receives the dated image path. TrueFav
+                does not fetch the image for AI. Some AI apps cannot open images.
               </p>
               <p>
-                When AI opens the viewing link, the third-party service phixiv receives the artwork ID.
-                TrueFav does not fetch the image from this link. To share an image directly, use local MCP on
-                your PC with an attachment you have permission to share. Cloud AI sharing excludes
-                attachments.
-              </p>
-              <p>
-                To change this setting, disconnect and reconnect cloud sharing, or stop automatic updates on
-                your PC and set them up again.
+                For local automatic updates, choose “Edit local sharing settings”, select the same options and
+                click “Update this shared file”. Clients using <code>--follow</code> see the changes on their
+                next read.
               </p>
             </details>
             <details id="split" open>
               <summary>Split large libraries into files</summary>
               <p>
-                Choose split storage when setting up a new connection. The search index is limited to 4 MiB in
-                total. Up to eight detail files can hold 4 MiB each. Standard search checks up to the first
-                240 characters of each post or summary and permitted note. It skips article text.
+                Choose split storage during setup or in “Edit sharing settings”. The search index is limited
+                to 4 MiB in total. Up to eight detail files can hold 4 MiB each. Standard search checks up to
+                the first 240 characters of each post or summary and permitted note. It skips article text.
               </p>
               <p>
                 On supported servers, try
@@ -1089,11 +1085,18 @@
             <details>
               <summary>Change or stop sharing</summary>
               <p>
-                For tag-based sharing, remove the tag and confirm a successful update. For all-card sharing,
-                removing a tag is not enough. Disconnect and set up a narrower selection. To stop, disconnect
-                in the AI app and in TrueFav. Disconnecting the cloud share stops access for every assistant
-                using it. Pending requests may remain in your cloud. Check the dedicated folder and provider
-                permissions if cleanup fails.
+                On the device where you set up sharing, open
+                <strong>AI integration → Edit sharing settings</strong>. Review the scope, duration and
+                allowed actions, then select “Apply changes”. This updates every AI app using this connection.
+              </p>
+              <p>
+                For tag-based sharing, remove a card’s tag and check that the update succeeded. If you share
+                all cards, removing a tag has no effect.
+              </p>
+              <p>
+                To stop sharing, disconnect in the AI app and in TrueFav. Disconnecting the cloud share stops
+                access for all connected AI apps. Pending requests may remain in your cloud. Check the
+                dedicated folder and provider permissions if cleanup fails.
               </p>
             </details>
           </section>
