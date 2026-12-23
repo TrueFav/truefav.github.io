@@ -287,6 +287,23 @@
                 title matches several notes or a link was already broken, give the note a unique title and
                 select it again with <strong>Link to note</strong>.
               </p>
+              <p>
+                Open <strong>Note links</strong> in the library sidebar to follow references between notes.
+                Find broken links and duplicate titles under Unresolved links, or look for notes with no
+                incoming or outgoing links.
+              </p>
+            </details>
+            <details id="note-history">
+              <summary>How can I bring back an earlier draft?</summary>
+              <p>
+                While editing, open <strong>Note history</strong> to compare a saved version with your draft.
+                Choose “Load into editor”, review the text and save. Your title and tags stay the same.
+              </p>
+              <p>
+                From 0.21.4, each note keeps up to 20 past versions of its text, with a combined limit of
+                200,000 characters. History stays in the open profile on this device. It is never synced or
+                exported.
+              </p>
             </details>
             <details id="note-navigation">
               <summary>How do I jump to a heading or replace text in a long note?</summary>
@@ -1088,6 +1105,11 @@
               waiting, the time shown is for the previous sync until article text finishes syncing.
             </p>
             <p>
+              In Main, open <strong>Last sync details</strong> to see how long the last completed sync took
+              and how many cards were sent, received or skipped because they were unchanged. You can also see
+              why the last failure in this tab occurred.
+            </p>
+            <p>
               Deletions sync both ways, so keep a <a href="#backup">separate backup of each library</a> before
               connecting. Original files don’t sync. In <strong>Storage &amp; sync</strong>, connect each
               device to the same provider and account. Leave both libraries open until sync finishes, then
@@ -1122,6 +1144,19 @@
                 If interrupted, select “Sync now” to resume. Do not delete files manually. After migration,
                 TrueFav updates only the groups that change. Article text syncs separately. Your existing
                 JSONL backups still work.
+              </p>
+            </details>
+            <details id="sync-recovery">
+              <summary>What if the old and new files disagree?</summary>
+              <p>
+                If sync stops because the same card has different versions in Google Drive or Dropbox, back up
+                and update TrueFav on every device. In the tab running sync, open Storage &amp; sync and
+                select <strong>Compare cloud copies</strong>.
+              </p>
+              <p>
+                The newer format may contain an older edit. Keep a separate copy of anything you need. Choose
+                one version per card, check deletions and tag-based AI sharing, then select “Resume sync with
+                selected copies”. The other copies will be removed from cloud storage.
               </p>
             </details>
           </section>
@@ -1190,7 +1225,15 @@
             <p>
               Set up automatic backups separately in each library under
               <a href="#backup">Backups &amp; data</a>. Locked profiles require encrypted automatic backups.
-              Quick Search, the sidebar, TrueFav New Tab and AI integration only use cards from Main.
+            </p>
+            <p>
+              In the Chrome extension from 0.21.4, Quick search and the sidebar start in Main. To search
+              another library, open it, unlock it if needed and select it near the search box. Only that
+              library is searched. In the sidebar, saves go there too.
+            </p>
+            <p>
+              When you close or lock that library, its suggestions disappear. Choose a library again to
+              continue. TrueFav New Tab and AI integration still use Main only.
             </p>
             <aside>
               <strong>What the lock protects</strong>
@@ -1422,6 +1465,11 @@
             </p>
             <p>For bookmarks and notes, see <a href="#migration">Import from other apps</a>.</p>
             <h3>Check for copies outside this browser</h3>
+            <p>
+              In Profiles, check the number of days since each library’s last backup. If the only confirmed
+              copy is in your browser, clearing browser data will erase it. Export another copy somewhere
+              else.
+            </p>
             <p>
               In 0.19.6 or later, <strong>Data protection</strong> under Backups &amp; data counts cards whose
               latest version could not be confirmed in the current sync account or the last file successfully
