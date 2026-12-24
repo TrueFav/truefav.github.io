@@ -31,7 +31,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>端末に保存する情報</h3>
 <p>TrueFavはAndroid版の保存・整理・検索のため、共有や入力で受け取ったURL、記事、メモ、画像、ファイル情報、タグ、下書きや設定を端末に保存します。TrueFavのアカウントは不要です。端末内の検索語やライブラリを検索のために運営へ送りません。広告配信やデータ販売は行いません。 「最近開いたカード」は初期オフです。有効にした場合は、この端末のプロファイルにカードの識別情報を最大30件記録します。履歴はいつでも消去でき、同期・バックアップ・AI共有には含めません。 「今日」のメモは通常のメモとして保存します。「あとで見る」「続きから」の指定と再表示する日付は、同期を使う場合はカードと一緒に同期します。保存カレンダーやタグの集計は端末上で行います。</p>
 <h3>ウィジェットと本人確認</h3>
-<p>ウィジェットを使うと、表示用のメモの抜粋などを端末内にも保存します。ホーム画面を見られる人にも内容が見えます。チェック操作はバックグラウンドで保存し、同期を設定した場合は同期します。端末認証にはAndroidの機能を使い、指紋や顔のデータをTrueFavは受け取りません。許可すると、固定タグや保存した検索の名前も表示します。保存した検索の検索語や条件をウィジェットには渡しません。</p>
+<p>ウィジェットを使うと、表示用のメモの抜粋などを端末内にも保存します。ホーム画面を見られる人にも内容が見えます。チェック操作はバックグラウンドで保存し、同期を設定した場合は同期します。端末認証にはAndroidの機能を使い、指紋や顔のデータをTrueFavは受け取りません。許可すると、固定タグや保存した検索の名前も表示します。保存した検索の検索語や条件をウィジェットには渡しません。ホームの「再発見」で画像を選ぶと、表示用の縮小画像を端末に保存します。許可済みの外部画像はアプリを開いたときに取得し、画像の配信元にIPアドレスと接続時刻が伝わります。</p>
 <h3>画像やサイトへの通信</h3>
 <p>新規導入時のメインではWebページ・動画・Xのサムネイルが初期オンです。表示時に画像の配信元に接続します。設定の「画像とサイトアイコン」で変更できます。アイコン、pixivのプレビュー、画像直リンクやphixivは個別の設定によります。リンク確認や画像の取得では、接続先にIPアドレス、時刻、要求したパスや作品IDなどが伝わります。更新確認を有効にするとGitHub Pagesに接続します。Androidでは、phixivによる表紙表示に加えて画像情報の照会もオンにした場合だけ、画像情報がないか読み込めなかった表示中の作品のIDをphixivに送ります。接続元のIPアドレスも伝わります。照会結果は一時的に使い、カードへの保存、同期、AI共有には使いません。</p>
 <h3>下書きとオフライン用のコピー</h3>
@@ -59,7 +59,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>What stays on your device</h3>
 <p>TrueFav for Android stores links, articles, notes, images, file information, tags, drafts and preferences on your device to help you save, organize and find them. No TrueFav account is required. Local search does not send your query or library to the developer. TrueFav serves no ads and does not sell data. Recent cards is off by default. When enabled, your profile on this device keeps references to up to 30 cards. You can clear this history at any time. It is excluded from sync, backups and AI sharing. Daily notes are saved as regular notes. For later, Continue and reminder dates sync with cards when you enable sync. The calendar and tag summaries are calculated on your device.</p>
 <h3>Widgets and device authentication</h3>
-<p>Widgets keep a local display copy of information such as note excerpts. Anyone who sees your home screen may see it. Checking a task saves it in the background and syncs it if enabled. Android handles device authentication. TrueFav does not receive your fingerprints or facial data. With your permission, widgets can also show pinned tags and saved search names. Widgets do not receive the search terms or filters for saved searches.</p>
+<p>Widgets keep a local display copy of information such as note excerpts. Anyone who sees your home screen may see it. Checking a task saves it in the background and syncs it if enabled. Android handles device authentication. TrueFav does not receive your fingerprints or facial data. With your permission, widgets can also show pinned tags and saved search names. Widgets do not receive the search terms or filters for saved searches. If you turn on Rediscover thumbnails in a Home widget, the device stores small display copies. When the app is open, fetching permitted remote images shares your IP address and the time of access with the image host.</p>
 <h3>Images and websites</h3>
 <p>On a new installation, the main profile loads web, video and X thumbnails from their hosts by default. Change this under Images and site icons. Separate options cover site icons, pixiv previews, direct images and phixiv. Loading images and checking links can reveal your IP address, request time, path or artwork ID to the destination. Optional update checks contact GitHub Pages. On Android, if you enable both phixiv covers and the separate lookup option, the app sends phixiv the ID of a visible work when image details are missing or loading fails. phixiv also sees your IP address. Lookup results are temporary and are never added to cards, synced or shared with AI.</p>
 <h3>Drafts and offline copies</h3>
@@ -87,7 +87,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>기기에 저장되는 정보</h3>
 <p>Android용 TrueFav는 사용자가 공유하거나 입력한 URL, 글, 메모, 이미지, 파일 정보, 태그, 임시 저장 내용과 설정을 기기에 저장해 정리와 검색에 사용합니다. TrueFav 계정이 필요 없습니다. 기기 내 검색 시 검색어와 보관함을 운영자에게 전송하지 않습니다. 광고를 표시하거나 데이터를 판매하지 않습니다. 최근에 열어 본 카드는 기본적으로 꺼져 있습니다. 켜면 이 기기의 프로필에 최대 30개의 카드 식별 정보가 기록됩니다. 언제든지 기록을 지울 수 있으며 동기화, 백업 및 AI 공유에는 포함되지 않습니다. 오늘의 메모는 일반 메모로 저장합니다. 동기화를 켜면 나중에 보기, 이어 보기 설정과 다시 볼 날짜가 카드와 함께 동기화됩니다. 저장 달력과 태그 통계는 기기에서 계산합니다.</p>
 <h3>위젯과 기기 인증</h3>
-<p>위젯은 메모 일부 등 표시할 내용을 기기에 별도로 보관합니다. 홈 화면을 보는 사람도 읽을 수 있습니다. 항목을 체크하면 백그라운드에서 저장하며 동기화를 설정한 경우 동기화합니다. 인증은 Android에서 처리하며 TrueFav는 지문이나 얼굴 정보를 받지 않습니다. 허용하면 고정 태그와 저장한 검색의 이름도 표시합니다. 저장한 검색어와 조건은 위젯에 전달하지 않습니다.</p>
+<p>위젯은 메모 일부 등 표시할 내용을 기기에 별도로 보관합니다. 홈 화면을 보는 사람도 읽을 수 있습니다. 항목을 체크하면 백그라운드에서 저장하며 동기화를 설정한 경우 동기화합니다. 인증은 Android에서 처리하며 TrueFav는 지문이나 얼굴 정보를 받지 않습니다. 허용하면 고정 태그와 저장한 검색의 이름도 표시합니다. 저장한 검색어와 조건은 위젯에 전달하지 않습니다. 홈 위젯에서 다시 발견의 미리보기 이미지를 켜면 기기에 작은 이미지를 저장합니다. 앱이 열려 있을 때 허용한 외부 이미지를 가져오면 이미지 제공자에게 IP 주소와 접속 시각이 전달됩니다.</p>
 <h3>이미지와 웹사이트</h3>
 <p>새로 설치한 기본 프로필에서는 웹페이지, 동영상, X 썸네일을 기본으로 해당 서버에서 불러옵니다. 이미지 및 사이트 아이콘 설정에서 변경할 수 있습니다. 사이트 아이콘, pixiv 미리보기, 직접 연결 이미지와 phixiv는 별도로 설정합니다. 이미지 로드와 링크 확인 시 IP 주소, 요청 시각, 경로나 작품 ID 등이 해당 사이트에 전달될 수 있습니다. 업데이트 확인을 켜면 GitHub Pages에 접속합니다. Android에서는 phixiv 표지 표시와 별도의 이미지 정보 조회를 모두 켠 경우에만 이미지 정보가 없거나 불러오지 못한 화면 속 작품의 ID를 phixiv에 보냅니다. IP 주소도 전달됩니다. 조회 결과는 일시적으로만 사용하며 카드에 저장하거나 동기화하거나 AI에 공유하지 않습니다.</p>
 <h3>임시 저장본 및 오프라인 사본</h3>
@@ -115,7 +115,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>设备上的数据</h3>
 <p>TrueFav 安卓版将您分享或输入的网址、文章、笔记、图片、文件信息、标签、草稿和设置保存在设备上，供整理与搜索。无需注册 TrueFav 账号。本地搜索不会将搜索词或收藏库发送给开发者。我们不投放广告，也不出售数据。 “最近打开的卡片”默认关闭。开启后，此设备的配置文件会记录最多 30 张卡片的标识信息。历史记录可随时清除，不会同步、备份或与 AI 共享。 今日笔记按普通笔记保存。启用同步时，稍后查看、继续查看和提醒日期会随卡片同步。保存日历和标签统计在设备上生成。</p>
 <h3>小组件和身份验证</h3>
-<p>小组件会在设备上另存笔记摘录等显示内容。能看到主屏幕的人也能读到这些内容。勾选任务后会在后台保存，如已启用同步还会进行同步。Android 负责验证身份，TrueFav 不会获取指纹或面部数据。经您允许，还会显示置顶标签和已保存搜索的名称。小组件不会收到已保存搜索的搜索词或筛选条件。</p>
+<p>小组件会在设备上另存笔记摘录等显示内容。能看到主屏幕的人也能读到这些内容。勾选任务后会在后台保存，如已启用同步还会进行同步。Android 负责验证身份，TrueFav 不会获取指纹或面部数据。经您允许，还会显示置顶标签和已保存搜索的名称。小组件不会收到已保存搜索的搜索词或筛选条件。如果在主屏幕小组件的“重新发现”中开启缩略图，设备会保存缩略图副本。打开应用后获取已获允许的外部图片时，图片提供方会收到你的 IP 地址和访问时间。</p>
 <h3>图片和网站</h3>
 <p>首次安装时，主配置默认从相应服务器加载网页、视频和 X 的缩略图。您可以在图片与网站图标设置中更改。网站图标、pixiv 预览、图片直链和 phixiv 可分别设置。加载图片或检查链接会向目标网站提供 IP 地址、请求时间、路径或作品 ID 等信息。启用更新检查后会连接 GitHub Pages。在 Android 上，同时开启 phixiv 封面和单独的图片信息查询后，仅当屏幕上显示的作品缺少图片信息或加载失败时，才会将作品 ID 发送给 phixiv。phixiv 也会收到您的 IP 地址。查询结果仅供临时显示，不会存入卡片、同步或分享给 AI。</p>
 <h3>草稿与离线副本</h3>
@@ -143,7 +143,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>裝置上的資料</h3>
 <p>TrueFav Android 版將您分享或輸入的網址、文章、筆記、圖片、檔案資訊、標籤、草稿及設定儲存在裝置中，方便整理和搜尋。無須註冊 TrueFav 帳戶。在裝置內搜尋時，不會將搜尋字詞或收藏庫傳給開發者。我們不刊登廣告，也不販售資料。 「最近開啟的卡片」預設關閉。啟用後，此裝置的設定檔會記錄最多 30 張卡片的識別資訊。可隨時清除記錄，記錄不會同步、備份或與 AI 共用。 今日筆記會以一般筆記儲存。啟用同步時，稍後查看、繼續查看和提醒日期會隨卡片同步。儲存日曆和標籤統計會在裝置上產生。</p>
 <h3>小工具和身分驗證</h3>
-<p>小工具會在裝置上另存筆記摘錄等顯示內容。看得到主畫面的人也能讀到這些內容。勾選工作後會在背景儲存，若已啟用同步也會進行同步。Android 負責身分驗證，TrueFav 不會取得指紋或臉部資料。經您允許，還會顯示置頂標籤與已儲存搜尋的名稱。小工具不會收到已儲存搜尋的搜尋字詞或篩選條件。</p>
+<p>小工具會在裝置上另存筆記摘錄等顯示內容。看得到主畫面的人也能讀到這些內容。勾選工作後會在背景儲存，若已啟用同步也會進行同步。Android 負責身分驗證，TrueFav 不會取得指紋或臉部資料。經您允許，還會顯示置頂標籤與已儲存搜尋的名稱。小工具不會收到已儲存搜尋的搜尋字詞或篩選條件。如果在主畫面小工具的「重新探索」中開啟縮圖，裝置會儲存縮圖副本。開啟應用程式後取得已允許的外部圖片時，圖片提供者會收到你的 IP 位址和存取時間。</p>
 <h3>圖片和網站</h3>
 <p>首次安裝時，主要設定檔預設會從來源網站載入網頁、影片和 X 的縮圖。您可在圖片與網站圖示設定中變更。網站圖示、pixiv 預覽、圖片直連和 phixiv 可個別設定。載入圖片或檢查連結會向目的地提供 IP 位址、請求時間、路徑或作品 ID 等資訊。啟用更新檢查後會連線至 GitHub Pages。在 Android 上，同時開啟 phixiv 封面和獨立的圖片資訊查詢後，只有在畫面上的作品缺少圖片資訊或載入失敗時，才會將作品 ID 傳送給 phixiv。phixiv 也會收到您的 IP 位址。查詢結果僅供暫時顯示，不會存入卡片、同步或分享給 AI。</p>
 <h3>草稿與離線副本</h3>

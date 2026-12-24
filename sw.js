@@ -2,8 +2,8 @@
 // カードの内容や共有 URL、認証の応答はここに保存しない。
 const scope = self.registration.scope;
 const prefix = 'truefav:' + scope + ':';
-const cacheName = prefix + "7c762dec23dbdcd77342";
-const assets = ["index.html","assets/index-BwGZbCbQ.css","assets/index-C6shRWag.js","assets/pdf-reader.js","assets/pdf-worker.js","manifest.webmanifest","icons/180.png","icons/192.png","icons/512.png","privacy.html"].map((path) => new URL(path, scope).href);
+const cacheName = prefix + "c516c5b6653f36c2bdd3";
+const assets = ["index.html","assets/index-Cd8HkpgZ.js","assets/index-DoptRpjS.css","assets/pdf-reader.js","assets/pdf-worker.js","manifest.webmanifest","icons/180.png","icons/192.png","icons/512.png","privacy.html"].map((path) => new URL(path, scope).href);
 const index = new URL('index.html', scope).href;
 const shareTarget = new URL('share-target', scope).href;
 
