@@ -205,7 +205,7 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <a href="#privacy-zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a>
 <a href="#privacy-zh-TW" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
 <h1>TrueFav Privacy Policy</h1>
-<p>This policy covers the web app and browser extensions for TrueFav 0.23.2, 0.23.1, 0.23.0, 0.22.4, 0.22.3, 0.22.2, 0.22.1, 0.22.0, 0.21.5, 0.21.4, 0.21.3, 0.21.2, 0.21.1, 0.21.0, 0.20.6, 0.20.5, 0.20.4, 0.20.3, 0.20.2, 0.20.1 and 0.20.0, as well as the optional TrueFav New Tab 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0 and 1.0.0 extension. It also covers the web app and browser extensions for TrueFav 0.19.9, 0.19.8, 0.19.7, 0.19.6, 0.19.5, 0.19.4, 0.19.3, 0.19.2, 0.19.1 and 0.19.0, the Chrome extensions for TrueFav 0.18.5, 0.18.4 and 0.18.3, the browser extensions for TrueFav 0.18.2, the live web app and PWA, the standalone demo and TrueFav MCP. Created 2026-12-15. Updated 2026-12-24.</p>
+<p>This policy covers the web app and browser extensions for TrueFav 0.23.3, 0.23.2, 0.23.1, 0.23.0, 0.22.4, 0.22.3, 0.22.2, 0.22.1, 0.22.0, 0.21.5, 0.21.4, 0.21.3, 0.21.2, 0.21.1, 0.21.0, 0.20.6, 0.20.5, 0.20.4, 0.20.3, 0.20.2, 0.20.1 and 0.20.0, as well as the optional TrueFav New Tab 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0 and 1.0.0 extension. It also covers the web app and browser extensions for TrueFav 0.19.9, 0.19.8, 0.19.7, 0.19.6, 0.19.5, 0.19.4, 0.19.3, 0.19.2, 0.19.1 and 0.19.0, the Chrome extensions for TrueFav 0.18.5, 0.18.4 and 0.18.3, the browser extensions for TrueFav 0.18.2, the live web app and PWA, the standalone demo and TrueFav MCP. Created 2026-12-15. Updated 2026-12-24.</p>
 <p><strong>When you save items normally or search your library, TrueFav does not send the contents of your cards or notes, or your search terms, to the developer.</strong> Your browser stores your cards and the article text used for search. Cloud sync, automatic backups, AI sharing, automatic MCP file updates and weekly link checks are off by default. Recent cards is off by default. When enabled, your profile on this device keeps references to up to 30 cards. You can clear this history at any time. It is excluded from sync, backups and AI sharing.</p>
 <ul><li><strong>Sync between devices.</strong> Your browser sends data directly to the storage provider you choose. Synced data does not pass through the official TrueFav server.</li><li><strong>Official cloud AI integration.</strong> The official TrueFav server temporarily reads shared content to process searches and requests for changes from AI clients. <strong>The official server does not store the contents of your cards or notes.</strong> It keeps credentials, expiry information and other details needed for the connection. Shared files and change requests are stored in your own Google Drive or Dropbox. Search results may remain in your AI chat history.</li><li><strong>Connections to other sites.</strong> Even if you use neither sync nor AI integration, TrueFav contacts other sites to display images, retrieve post information and check links, among other things. The web host and the sites you connect to may receive your IP address, the time of the request, browser information and similar details.</li></ul>
 <h2>What TrueFav stores and why</h2>
@@ -226,12 +226,14 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <p>Even if you clear a note, the previous text may remain on the device until sync completes or you permanently delete the card. This also applies if you do not use sync. These comparison records are excluded from cloud uploads, JSONL backups and MCP exports.</p>
 <h3>File cards</h3>
 <p>TrueFav stores cloud links as complete URLs, including any sharing tokens. When you save an open file in the extension, it uses the URL and tab title to identify the file name and format. Preview and Open in cloud open the destination in another tab. Pasting a link alone does not fetch the file. These services are excluded from weekly link checks, but manual checks may contact them.</p>
-<p><strong>TrueFav sends the original file to Google Drive only when you select Upload to Drive while connected and save.</strong> It stores files up to 100 MiB in a private folder named <code>TrueFav Originals</code> at the root of the connected My Drive. It also records a SHA-256 checksum in Drive to reuse identical originals. For Dropbox and OneDrive files, you can register links only.</p>
-<p>When creating a cover and search data, TrueFav reads the file you specify in one of two ways.</p>
-<ul><li><strong>Select the same file.</strong> Your browser reads the local file without uploading it. TrueFav also checks the format to help prevent accidental use of a backup or sync record.</li><li><strong>Build from Drive.</strong> You manually retrieve a file that TrueFav has permission to access from the connected Google Drive. The limit is 16 MiB.</li></ul>
+<p><strong>TrueFav sends the original file to Google Drive only when you select Upload to Drive while connected and save.</strong> It stores files up to 100 MiB in a private folder named <code>TrueFav Originals</code> at the root of the connected My Drive. It also records a SHA-256 checksum in Drive to reuse identical originals. You can add OneDrive files by link.</p>
+<p><strong>Uploading originals to Dropbox.</strong> When you connect Dropbox in Main, select a file and confirm, TrueFav stores the original (up to 100 MiB) in <code>TrueFav Originals</code> inside its dedicated app folder. It prefixes the file name with a SHA-256 checksum and reuses an existing original if both name and content match. The card stores a file identifier for use in TrueFav. Sync and backups include this identifier. TrueFav excludes these cards from AI sharing.</p>
+<p>TrueFav does not create sharing links or change permissions. It skips destinations that Dropbox reports as shared. Some existing links, including view-only links to parent folders, may go undetected. Check sharing settings on parent folders before uploading.</p>
+<p>To create a cover and search data, choose how TrueFav reads the file.</p>
+<ul><li><strong>Select the same file.</strong> Your browser reads the local file without uploading it. TrueFav also checks the format to help prevent accidental use of a backup or sync record.</li><li><strong>Build from Drive.</strong> You manually retrieve a file that TrueFav has permission to access from the connected Google Drive. The limit is 16 MiB.</li><li><strong>Build from Dropbox.</strong> Connect the same Dropbox account to retrieve an original you uploaded through TrueFav. You can also choose Download from Dropbox to save the original on your device.</li></ul>
 <p>The browser stores the file name, size, checksum, a small cover if available and a bit sequence for search. The sequence records hashed combinations of characters from the text. It may be possible to infer whether a particular term appears. The cover may reveal part of the content. Take care on shared devices and use the option to remove the cover and search data from this device when you no longer need them. Searching does not retrieve the linked original.</p>
 <p><strong>Sync, backups and MCP sharing exclude original files, local paths and read permissions, extracted text, automatically generated covers and search bit sequences.</strong> Sharing URLs and titles recorded on cards are included in regular sync, JSONL, JSON and CSV. Older local file cards may also include the file name, size, modification time, checksum and a link for opening the file on another device.</p>
-<p>After setting a cloud link, you can remove a copy or reference saved by an older version from the device file menu. Once permanent deletion of a card reaches a device, TrueFav also deletes its cover, search data and older copies or references on that device. Originals uploaded to Google Drive and files on your device remain.</p>
+<p>After setting a cloud link, you can remove a copy or reference saved by an older version from the device file menu. Once permanent deletion of a card reaches a device, TrueFav also deletes its cover, search data and older copies or references on that device. Originals uploaded to Google Drive or Dropbox and files on your device remain.</p>
 <h3>Video thumbnails</h3>
 <p>From 0.19.9, when you save a YouTube or Niconico video page in the extension or revisit a saved video with site integration enabled, TrueFav checks the image host and video ID in the page’s metadata. Only a matching thumbnail URL is saved on the card. Regular sync and backups include this URL. MCP sharing excludes it.</p>
 <p>Pasting a video URL into the web app alone does not fetch a thumbnail. To display a saved thumbnail, your browser contacts the image host directly without sending a referrer. TrueFav does not attach an image file automatically. Manual attachments take priority, and a thumbnail removed in the editor stays off.</p>
@@ -317,7 +319,7 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <a href="#privacy-zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a>
 <a href="#privacy-zh-TW" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
 <h1>TrueFav 개인정보 처리방침</h1>
-<p>이 방침은 TrueFav 0.23.2·0.23.1·0.23.0·0.22.4·0.22.3·0.22.2·0.22.1·0.22.0·0.21.5·0.21.4·0.21.3·0.21.2·0.21.1·0.21.0·0.20.6·0.20.5·0.20.4·0.20.3·0.20.2·0.20.1·0.20.0의 웹 앱과 브라우저 확장 프로그램, 선택적으로 설치하는 별도 확장 프로그램 TrueFav New Tab 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0 및 1.0.0에 적용됩니다. TrueFav 0.19.9·0.19.8·0.19.7·0.19.6·0.19.5·0.19.4·0.19.3·0.19.2·0.19.1·0.19.0의 웹 앱과 브라우저 확장 프로그램, TrueFav 0.18.5·0.18.4·0.18.3의 Chrome 확장 프로그램, TrueFav 0.18.2의 브라우저 확장 프로그램, 현재 제공 중인 웹 앱과 PWA, 독립 실행형 데모 및 TrueFav MCP에도 적용됩니다. 2026년 12월 15일에 작성하고 같은 달 24일에 업데이트했습니다.</p>
+<p>이 방침은 TrueFav 0.23.3·0.23.2·0.23.1·0.23.0·0.22.4·0.22.3·0.22.2·0.22.1·0.22.0·0.21.5·0.21.4·0.21.3·0.21.2·0.21.1·0.21.0·0.20.6·0.20.5·0.20.4·0.20.3·0.20.2·0.20.1·0.20.0의 웹 앱과 브라우저 확장 프로그램, 선택적으로 설치하는 별도 확장 프로그램 TrueFav New Tab 1.1.5·1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0 및 1.0.0에 적용됩니다. TrueFav 0.19.9·0.19.8·0.19.7·0.19.6·0.19.5·0.19.4·0.19.3·0.19.2·0.19.1·0.19.0의 웹 앱과 브라우저 확장 프로그램, TrueFav 0.18.5·0.18.4·0.18.3의 Chrome 확장 프로그램, TrueFav 0.18.2의 브라우저 확장 프로그램, 현재 제공 중인 웹 앱과 PWA, 독립 실행형 데모 및 TrueFav MCP에도 적용됩니다. 2026년 12월 15일에 작성하고 같은 달 24일에 업데이트했습니다.</p>
 <p><strong>평소에 카드를 저장하거나 목록에서 검색할 때 카드와 메모의 내용, 검색어는 TrueFav 개발자에게 전송되지 않습니다.</strong> 카드와 검색용 글 본문은 사용 중인 브라우저에 저장됩니다. 클라우드 동기화, 자동 백업, AI와 공유, MCP용 파일 자동 업데이트, 주간 링크 확인은 기본적으로 꺼져 있습니다. 최근에 열어 본 카드는 기본적으로 꺼져 있습니다. 켜면 이 기기의 프로필에 최대 30개의 카드 식별 정보가 기록됩니다. 언제든지 기록을 지울 수 있으며 동기화, 백업 및 AI 공유에는 포함되지 않습니다.</p>
 <ul><li><strong>기기 간 동기화</strong>　브라우저에서 선택한 저장소로 데이터를 직접 전송합니다. 동기화하는 데이터는 TrueFav 공식 서버를 거치지 않습니다.</li><li><strong>공식 클라우드 AI 연동</strong>　TrueFav 공식 서버는 공유 내용을 일시적으로 읽어 AI의 검색 및 변경 요청을 처리합니다. <strong>카드와 메모의 내용은 공식 서버에 저장하지 않습니다.</strong> 연결에 필요한 인증 정보와 유효기간 등은 보관합니다. 공유 파일과 변경 요청은 사용자의 Google Drive 또는 Dropbox에 저장되며, 검색 결과는 AI 대화 기록에 남을 수 있습니다.</li><li><strong>외부 사이트 접속</strong>　동기화나 AI 연동을 사용하지 않아도 이미지를 표시하거나 게시물 정보를 가져오거나 링크를 확인할 때 등에 외부 사이트에 접속합니다. 웹 앱을 제공하는 서버나 접속 대상 사이트에 IP 주소, 접속 시각, 브라우저 정보 등이 전달될 수 있습니다.</li></ul>
 <h2>저장하는 정보와 이용 목적</h2>
@@ -338,12 +340,14 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <p>메모를 비우더라도 동기화가 완료되거나 카드를 영구 삭제할 때까지 이전 메모가 기기에 남을 수 있습니다. 동기화를 사용하지 않을 때도 마찬가지입니다. 대조용 기록은 클라우드 전송, JSONL 백업, MCP용 내보내기에 포함하지 않습니다.</p>
 <h3>파일 카드</h3>
 <p>클라우드 링크는 공유용 문자열이 포함된 URL 그대로 저장합니다. 확장 프로그램에서 열려 있는 파일을 저장할 때는 URL과 탭 제목으로 파일 이름과 형식을 판단합니다. ‘미리보기’나 ‘클라우드에서 열기’를 누르면 새 탭에서 링크를 엽니다. 링크를 붙여넣기만 해서는 파일을 가져오지 않습니다. 해당 서비스는 주간 링크 확인에서 제외하지만 수동으로 링크를 확인할 때는 접속할 수 있습니다.</p>
-<p><strong>Google Drive에 연결한 상태에서 ‘Drive에 업로드’를 선택하고 저장을 실행할 때 파일 원본을 Google Drive로 전송합니다.</strong> 100 MiB 이하의 파일을 연결된 내 드라이브의 최상위 경로에 있는 비공유 폴더 <code>TrueFav Originals</code>에 저장합니다. 내용이 같은 원본을 재사용하기 위해 SHA-256 해시값도 Drive에 기록합니다. Dropbox와 OneDrive 파일은 링크만 등록할 수 있습니다.</p>
-<p>‘표지와 검색 정보’를 만들 때는 사용자가 지정한 파일을 다음 두 방법 중 하나로 읽습니다.</p>
-<ul><li><strong>같은 파일 선택</strong>　기기에 있는 파일을 브라우저에서 읽습니다. 업로드하지 않습니다. 실수로 백업이나 동기화 기록을 사용하지 않도록 파일 형식도 확인합니다.</li><li><strong>Drive 파일로 만들기</strong>　사용자가 직접 실행하면 TrueFav에 접근 권한을 부여한 대상 파일을 연결된 Google Drive에서 가져옵니다. 크기 제한은 16 MiB입니다.</li></ul>
+<p><strong>Google Drive에 연결한 상태에서 ‘Drive에 업로드’를 선택하고 저장을 실행할 때 파일 원본을 Google Drive로 전송합니다.</strong> 100 MiB 이하의 파일을 연결된 내 드라이브의 최상위 경로에 있는 비공유 폴더 <code>TrueFav Originals</code>에 저장합니다. 내용이 같은 원본을 재사용하기 위해 SHA-256 해시값도 Drive에 기록합니다. OneDrive 파일은 링크로 등록합니다.</p>
+<p><strong>Dropbox에 원본 저장</strong>　기본 프로필에서 Dropbox에 연결하고 파일을 선택한 후 저장을 확정하면 전용 앱 폴더 안의 <code>TrueFav Originals</code>에 100 MiB 이하의 원본을 저장합니다. 파일 이름 앞에 내용 확인용 SHA-256 해시값을 붙이며, 이름과 내용이 같은 원본은 재사용합니다. 카드에는 TrueFav에서 사용할 파일 식별자를 기록합니다. 이 식별자는 카드와 함께 동기화 및 백업됩니다. 이 카드는 AI와 공유하지 않습니다.</p>
+<p>TrueFav는 공유 링크를 만들거나 권한을 변경하지 않습니다. Dropbox에서 공유 중으로 표시한 위치에는 저장하지 않습니다. 상위 폴더의 기존 보기 전용 링크 등은 감지하지 못할 수 있으므로 저장 전에 상위 폴더의 공유 범위도 확인하세요.</p>
+<p>‘표지와 검색 정보’를 만들 때는 선택한 방법으로 지정한 파일을 읽습니다.</p>
+<ul><li><strong>같은 파일 선택</strong>　기기에 있는 파일을 브라우저에서 읽습니다. 업로드하지 않습니다. 실수로 백업이나 동기화 기록을 사용하지 않도록 파일 형식도 확인합니다.</li><li><strong>Drive 파일로 만들기</strong>　사용자가 직접 실행하면 TrueFav에 접근 권한을 부여한 대상 파일을 연결된 Google Drive에서 가져옵니다. 크기 제한은 16 MiB입니다.</li><li><strong>Dropbox에서 만들기</strong>　동일한 Dropbox 계정에 연결하여 TrueFav에서 업로드한 원본을 직접 가져옵니다. Dropbox에서 원본을 다운로드하여 기기에 저장할 수도 있습니다.</li></ul>
 <p>브라우저에는 파일 이름, 크기, 대조용 해시값, 생성에 성공한 작은 표지 이미지와 검색용 비트열을 저장합니다. 비트열은 본문에 있는 문자의 조합을 해시값으로 변환해 기록한 것으로, 이를 통해 특정 단어의 포함 여부를 추측할 수 있습니다. 표지에는 내용의 일부가 보입니다. 여러 사람이 함께 쓰는 기기에서는 주의해서 다루고 더 이상 필요하지 않으면 ‘표지와 검색 정보’ → ‘이 기기에서 삭제’를 사용하세요. 검색할 때는 링크 대상의 원본을 가져오지 않습니다.</p>
 <p><strong>파일 원본, 기기 내 저장 위치나 읽기 권한, 읽어 온 본문, 자동으로 생성한 표지와 비트열은 동기화, 백업, MCP 공유에 포함하지 않습니다.</strong> 카드에 기록한 공유 URL과 제목은 일반 동기화, JSONL, JSON, CSV에 포함됩니다. 이전 버전에서 만든 기기 파일 카드에는 이름, 크기, 업데이트 일시, 대조용 해시값이나 ‘다른 기기에서 열 링크’도 포함될 수 있습니다.</p>
-<p>이전 버전에서 저장한 사본이나 원본과의 연결은 클라우드 링크를 설정한 후 ‘기기의 파일’ → ‘이전 사본 또는 연결 삭제’에서 제거할 수 있습니다. 카드의 영구 삭제가 반영된 기기에서는 표지와 검색 정보, 이전 버전의 사본이나 연결도 삭제됩니다. Google Drive에 업로드한 원본과 기기에 있는 파일은 그대로 남습니다.</p>
+<p>이전 버전에서 저장한 사본이나 원본과의 연결은 클라우드 링크를 설정한 후 ‘기기의 파일’ → ‘이전 사본 또는 연결 삭제’에서 제거할 수 있습니다. 카드의 영구 삭제가 반영된 기기에서는 표지와 검색 정보, 이전 버전의 사본이나 연결도 삭제됩니다. Google Drive 또는 Dropbox에 업로드한 원본과 기기에 있는 파일은 그대로 남습니다.</p>
 <h3>동영상 썸네일</h3>
 <p>0.19.9부터 확장 프로그램에서 YouTube나 니코니코 동영상 시청 페이지를 저장하거나 사이트 연동을 켠 상태로 저장된 동영상을 다시 열면 페이지 메타 태그에 있는 이미지 제공처와 동영상 ID를 확인합니다. 해당 동영상과 일치하는 썸네일 URL만 카드에 기록합니다. 이 URL은 일반 동기화와 백업에 포함되며 MCP 공유에서는 제외됩니다.</p>
 <p>웹 앱에 동영상 URL을 붙여넣기만 하면 썸네일을 가져오지 않습니다. 저장된 썸네일을 표시할 때 브라우저가 참조 주소를 보내지 않고 이미지 제공처에 직접 연결합니다. 이미지 파일을 자동으로 첨부하지 않습니다. 직접 첨부한 이미지가 우선하며 편집 화면에서 제거한 썸네일은 자동으로 복원하지 않습니다.</p>
@@ -429,7 +433,7 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <a href="#privacy-zh-CN" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a>
 <a href="#privacy-zh-TW" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
 <h1>TrueFav 隐私政策</h1>
-<p>本政策适用于 TrueFav 0.23.2、0.23.1、0.23.0、0.22.4、0.22.3、0.22.2、0.22.1、0.22.0、0.21.5、0.21.4、0.21.3、0.21.2、0.21.1、0.21.0、0.20.6、0.20.5、0.20.4、0.20.3、0.20.2、0.20.1 和 0.20.0 网页版和浏览器扩展，以及可选的独立扩展 TrueFav New Tab 1.1.4、1.1.3、1.1.2、1.1.1、1.1.0 和 1.0.0。本政策也适用于 TrueFav 0.19.9、0.19.8、0.19.7、0.19.6、0.19.5、0.19.4、0.19.3、0.19.2、0.19.1 和 0.19.0 的网页版和浏览器扩展，TrueFav 0.18.5、0.18.4 和 0.18.3 的 Chrome 扩展，TrueFav 0.18.2 的浏览器扩展，以及当前公开的网页版、PWA、独立演示版和 TrueFav MCP。制定于 2026 年 12 月 15 日，同月 24 日更新。</p>
+<p>本政策适用于 TrueFav 0.23.3、0.23.2、0.23.1、0.23.0、0.22.4、0.22.3、0.22.2、0.22.1、0.22.0、0.21.5、0.21.4、0.21.3、0.21.2、0.21.1、0.21.0、0.20.6、0.20.5、0.20.4、0.20.3、0.20.2、0.20.1 和 0.20.0 网页版和浏览器扩展，以及可选的独立扩展 TrueFav New Tab 1.1.5、1.1.4、1.1.3、1.1.2、1.1.1、1.1.0 和 1.0.0。本政策也适用于 TrueFav 0.19.9、0.19.8、0.19.7、0.19.6、0.19.5、0.19.4、0.19.3、0.19.2、0.19.1 和 0.19.0 的网页版和浏览器扩展，TrueFav 0.18.5、0.18.4 和 0.18.3 的 Chrome 扩展，TrueFav 0.18.2 的浏览器扩展，以及当前公开的网页版、PWA、独立演示版和 TrueFav MCP。制定于 2026 年 12 月 15 日，同月 24 日更新。</p>
 <p><strong>日常保存和在收藏列表中搜索时，TrueFav 不会将卡片内容、笔记内容或搜索词发送给开发者。</strong> 卡片和用于搜索的文章正文保存在您的浏览器中。云同步、自动备份、与 AI 共享、自动更新 MCP 文件和每周检查链接默认均为关闭状态。 “最近打开的卡片”默认关闭。开启后，此设备的配置文件会记录最多 30 张卡片的标识信息。历史记录可随时清除，不会同步、备份或与 AI 共享。</p>
 <ul><li><strong>跨设备同步</strong>　浏览器将数据直接发送到您选择的存储位置。同步数据不经过 TrueFav 官方服务器。</li><li><strong>官方云端 AI 连接</strong>　TrueFav 官方服务器会临时读取共享内容，以处理来自 AI 的搜索和更改请求。<strong>官方服务器不保存卡片或笔记的内容。</strong> 服务器会保管连接所需的身份验证信息、有效期等。共享文件和更改请求保存在您自己的 Google Drive 或 Dropbox 中，搜索结果可能留在 AI 的对话记录中。</li><li><strong>连接外部网站</strong>　即使您不使用同步或 AI 连接，显示图片、获取帖子信息和检查链接等操作也会连接外部网站。网页版的托管方和所连接的网站可能会收到 IP 地址、访问时间、浏览器信息等。</li></ul>
 <h2>保存的信息及用途</h2>
@@ -450,12 +454,14 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <p>即使您清空笔记，先前的笔记仍可能留在设备上，直至同步完成或卡片被永久删除。不使用同步时也同样如此。用于比对的记录不会发送到云端，也不包含在 JSONL 备份或 MCP 导出文件中。</p>
 <h3>文件卡片</h3>
 <p>云端链接会以完整网址保存，包括其中用于共享的字符串。使用扩展保存已打开的文件时，会根据网址和标签页标题判断文件名称与格式。点击“预览”或“在云端打开”会在新标签页打开链接。仅粘贴链接不会获取文件。每周链接检查会跳过支持的文件服务，但手动检查链接时可能会联网。</p>
-<p><strong>只有在连接 Google Drive 后选择“上传到云端硬盘”并执行保存，才会将文件本身发送到 Google Drive。</strong> 不超过 100 MiB 的文件会保存在当前所连接的“我的云端硬盘”根目录下未共享的 <code>TrueFav Originals</code> 文件夹中。为重复使用内容相同的原文件，TrueFav 还会在 Drive 中记录 SHA-256 校验值。对于 Dropbox 和 OneDrive 文件，只能登记链接。</p>
+<p><strong>只有在连接 Google Drive 后选择“上传到云端硬盘”并执行保存，才会将文件本身发送到 Google Drive。</strong> 不超过 100 MiB 的文件会保存在当前所连接的“我的云端硬盘”根目录下未共享的 <code>TrueFav Originals</code> 文件夹中。为重复使用内容相同的原文件，TrueFav 还会在 Drive 中记录 SHA-256 校验值。OneDrive 文件可通过链接添加。</p>
+<p><strong>将原文件保存到 Dropbox</strong>　在主配置中连接 Dropbox、选择文件并确认保存后，TrueFav 会将不超过 100 MiB 的原文件保存到应用专用文件夹内的 <code>TrueFav Originals</code> 中。文件名会加上内容的 SHA-256 校验值作为前缀。若文件名和内容均相同，则沿用已有文件。卡片会记录供 TrueFav 使用的文件标识符，标识符随卡片同步和备份。这类卡片不会与 AI 共享。</p>
+<p>TrueFav 不会创建共享链接或更改访问权限。对于 Dropbox 标为已共享的保存位置，TrueFav 会停止保存。已有的共享链接（如上级文件夹的只读链接）可能无法全部检测到，请在上传前检查上级文件夹的共享设置。</p>
 <p>生成“封面和搜索信息”时，TrueFav 会通过以下任一方式读取您指定的文件。</p>
-<ul><li><strong>选择同一文件</strong>　浏览器读取设备上的本地文件，不会上传。TrueFav 也会检查文件格式，以免误用备份或同步记录。</li><li><strong>从云端硬盘生成</strong>　您可以从当前连接的 Google Drive 手动获取已允许 TrueFav 访问的指定文件，大小上限为 16 MiB。</li></ul>
+<ul><li><strong>选择同一文件</strong>　浏览器读取设备上的本地文件，不会上传。TrueFav 也会检查文件格式，以免误用备份或同步记录。</li><li><strong>从云端硬盘生成</strong>　您可以从当前连接的 Google Drive 手动获取已允许 TrueFav 访问的指定文件，大小上限为 16 MiB。</li><li><strong>从 Dropbox 生成</strong>　连接同一个 Dropbox 账号后，您可手动获取通过 TrueFav 上传的原文件，也可将原文件从 Dropbox 下载到设备。</li></ul>
 <p>浏览器会保存文件名、大小、校验值，以及成功生成的小尺寸封面和用于搜索的比特串。比特串用哈希值记录文中的字符组合，可用于推测文件是否包含某些词。封面也会显示部分内容。请谨慎使用共用设备，不再需要时，请选择“封面和搜索信息”→“从此设备清除”。搜索时不会从链接目标获取原文件。</p>
 <p><strong>原文件、设备上的存储路径和读取权限、读取的正文、自动生成的封面和比特串都不参与同步、备份或 MCP 共享。</strong> 卡片中记录的共享网址和标题会包含在常规同步、JSONL、JSON 和 CSV 中。旧版的本地文件卡片还可能包含文件名、大小、更新时间、校验值和“供其他设备打开的链接”。</p>
-<p>为旧版卡片设置云端链接后，您可以通过“本地文件”→“移除旧副本或本地关联”移除旧版保存的副本或关联。卡片的永久删除在设备上生效后，其封面、搜索信息、旧版副本和关联也会删除。上传到 Google Drive 的原文件和本地文件都会保留。</p>
+<p>为旧版卡片设置云端链接后，您可以通过“本地文件”→“移除旧副本或本地关联”移除旧版保存的副本或关联。卡片的永久删除在设备上生效后，其封面、搜索信息、旧版副本和关联也会删除。上传到 Google Drive 或 Dropbox 的原文件和本地文件都会保留。</p>
 <h3>视频缩略图</h3>
 <p>从 0.19.9 起，通过扩展程序保存 YouTube 或 Niconico 视频播放页，或在启用网站联动后重新打开已保存的视频时，TrueFav 会核对网页元数据中的图片来源和视频 ID。只有匹配的缩略图网址才会记录在卡片中。该网址会用于常规同步和备份，不通过 MCP 共享。</p>
 <p>仅在网页版粘贴视频网址不会获取缩略图。显示已保存的缩略图时，浏览器会直接连接图片提供方，不发送来源网址。TrueFav 不会自动附加图片文件。手动添加的图片优先显示，在编辑时移除的缩略图不会自动恢复。</p>
@@ -541,7 +547,7 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <a href="#privacy-zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a>
 <a href="#privacy-zh-TW" lang="zh-TW" hreflang="zh-TW" aria-current="page">繁體中文</a></nav>
 <h1>TrueFav 隱私權政策</h1>
-<p>本政策適用於 TrueFav 0.23.2、0.23.1、0.23.0、0.22.4、0.22.3、0.22.2、0.22.1、0.22.0、0.21.5、0.21.4、0.21.3、0.21.2、0.21.1、0.21.0、0.20.6、0.20.5、0.20.4、0.20.3、0.20.2、0.20.1、0.20.0 網頁版與瀏覽器擴充功能，以及可選擇安裝的獨立擴充功能 TrueFav New Tab 1.1.4、1.1.3、1.1.2、1.1.1、1.1.0 與 1.0.0。本政策也適用於 TrueFav 0.19.9、0.19.8、0.19.7、0.19.6、0.19.5、0.19.4、0.19.3、0.19.2、0.19.1、0.19.0 的網頁版與瀏覽器擴充功能，TrueFav 0.18.5、0.18.4、0.18.3 的 Chrome 擴充功能，TrueFav 0.18.2 的瀏覽器擴充功能，以及目前公開的網頁版與 PWA、獨立示範版和 TrueFav MCP。制定日期為 2026 年 12 月 15 日，更新日期為同月 24 日。</p>
+<p>本政策適用於 TrueFav 0.23.3、0.23.2、0.23.1、0.23.0、0.22.4、0.22.3、0.22.2、0.22.1、0.22.0、0.21.5、0.21.4、0.21.3、0.21.2、0.21.1、0.21.0、0.20.6、0.20.5、0.20.4、0.20.3、0.20.2、0.20.1、0.20.0 網頁版與瀏覽器擴充功能，以及可選擇安裝的獨立擴充功能 TrueFav New Tab 1.1.5、1.1.4、1.1.3、1.1.2、1.1.1、1.1.0 與 1.0.0。本政策也適用於 TrueFav 0.19.9、0.19.8、0.19.7、0.19.6、0.19.5、0.19.4、0.19.3、0.19.2、0.19.1、0.19.0 的網頁版與瀏覽器擴充功能，TrueFav 0.18.5、0.18.4、0.18.3 的 Chrome 擴充功能，TrueFav 0.18.2 的瀏覽器擴充功能，以及目前公開的網頁版與 PWA、獨立示範版和 TrueFav MCP。制定日期為 2026 年 12 月 15 日，更新日期為同月 24 日。</p>
 <p><strong>日常儲存及在清單中搜尋時，TrueFav 不會將卡片內容、筆記內容或搜尋字詞傳送給開發者。</strong> 卡片及供搜尋用的文章正文都儲存在您的瀏覽器中。雲端同步、自動備份、與 AI 分享、自動更新 MCP 檔案及每週連結檢查預設皆為關閉。 「最近開啟的卡片」預設關閉。啟用後，此裝置的設定檔會記錄最多 30 張卡片的識別資訊。可隨時清除記錄，記錄不會同步、備份或與 AI 共用。</p>
 <ul><li><strong>跨裝置同步</strong>　瀏覽器會將資料直接傳送到您選擇的儲存位置。同步資料不會經過 TrueFav 官方伺服器。</li><li><strong>官方雲端 AI 連線</strong>　TrueFav 官方伺服器會暫時讀取您分享的內容，處理 AI 的搜尋及變更請求。<strong>官方伺服器不會儲存卡片或筆記的內容。</strong> 伺服器會保留連線所需的驗證資訊、有效期限等。分享檔案和變更請求會儲存在您自己的 Google 雲端硬碟或 Dropbox，搜尋結果也可能留在 AI 的對話紀錄中。</li><li><strong>連線至外部網站</strong>　即使未使用同步或 AI 連線，顯示圖片、取得貼文資訊、檢查連結等操作仍會連線至外部網站。提供網頁版的主機及連線的網站可能會收到您的 IP 位址、連線時間、瀏覽器資訊等。</li></ul>
 <h2>儲存的資訊及用途</h2>
@@ -562,12 +568,14 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <p>即使您已清空筆記，在同步完成或永久刪除卡片之前，先前的筆記仍可能留在裝置上。未使用同步時也可能如此。供比對的紀錄不會傳送到雲端，也不會納入 JSONL 備份或匯出的 MCP 資料。</p>
 <h3>檔案卡片</h3>
 <p>TrueFav 會完整儲存雲端連結的網址，包括用於分享的字串。透過擴充功能儲存目前開啟的檔案時，TrueFav 會根據網址和分頁標題判斷檔案名稱與格式。按下「預覽」或「在雲端開啟」會在新分頁中開啟連結。只貼上連結不會下載檔案。每週連結檢查會略過這些服務，但手動檢查連結時仍可能與服務連線。</p>
-<p><strong>只有在連線期間選擇「上傳至雲端硬碟」並執行儲存時，TrueFav 才會將檔案本身傳送到 Google 雲端硬碟。</strong> 大小不超過 100 MiB 的檔案會儲存到目前連線的「我的雲端硬碟」根目錄下未共用的 <code>TrueFav Originals</code> 資料夾。為了重複使用內容相同的原檔，TrueFav 也會在雲端硬碟記錄 SHA-256 雜湊值，供比對使用。Dropbox 與 OneDrive 檔案只能登錄連結。</p>
+<p><strong>只有在連線期間選擇「上傳至雲端硬碟」並執行儲存時，TrueFav 才會將檔案本身傳送到 Google 雲端硬碟。</strong> 大小不超過 100 MiB 的檔案會儲存到目前連線的「我的雲端硬碟」根目錄下未共用的 <code>TrueFav Originals</code> 資料夾。為了重複使用內容相同的原檔，TrueFav 也會在雲端硬碟記錄 SHA-256 雜湊值，供比對使用。OneDrive 檔案可以透過連結新增。</p>
+<p><strong>將原始檔儲存至 Dropbox</strong>　在主要設定檔中連線至 Dropbox、選取檔案並確認儲存後，TrueFav 會將不超過 100 MiB 的原始檔儲存至應用程式專用資料夾內的 <code>TrueFav Originals</code>。檔名前會加上內容的 SHA-256 雜湊值。如果檔名及內容皆相同，則沿用現有的檔案。卡片會記錄供 TrueFav 使用的檔案識別碼，並隨卡片同步及備份。這類卡片不會與 AI 分享。</p>
+<p>TrueFav 不會建立分享連結或變更存取權限。若 Dropbox 將儲存位置標示為已共用，TrueFav 就會停止儲存。系統可能無法偵測所有現有分享連結，例如上層資料夾的唯讀連結，請在上傳前確認上層資料夾的分享設定。</p>
 <p>建立「封面與搜尋資訊」時，TrueFav 會依照您選擇的下列方式之一讀取指定檔案。</p>
-<ul><li><strong>選取同一個檔案</strong>　瀏覽器會讀取您裝置上的檔案，不會上傳。TrueFav 也會檢查檔案格式，避免誤用備份或同步紀錄。</li><li><strong>從雲端硬碟產生</strong>　由您手動從目前連線的 Google 雲端硬碟取得已授權 TrueFav 存取的指定檔案。檔案大小上限為 16 MiB。</li></ul>
+<ul><li><strong>選取同一個檔案</strong>　瀏覽器會讀取您裝置上的檔案，不會上傳。TrueFav 也會檢查檔案格式，避免誤用備份或同步紀錄。</li><li><strong>從雲端硬碟產生</strong>　由您手動從目前連線的 Google 雲端硬碟取得已授權 TrueFav 存取的指定檔案。檔案大小上限為 16 MiB。</li><li><strong>從 Dropbox 產生</strong>　連線至相同的 Dropbox 帳號後，您可手動取得透過 TrueFav 上傳的原始檔，也可以從 Dropbox 下載原始檔並儲存至裝置。</li></ul>
 <p>瀏覽器會儲存檔案名稱、大小、用於比對的雜湊值，以及成功產生的封面縮圖和搜尋用位元序列。位元序列記錄了文章中字元組合轉換而成的雜湊值，可以據此推測檔案是否包含特定詞語。封面也可能顯示部分內容。使用共用裝置時請特別留意，不再需要時請選擇「封面與搜尋資訊」→「從這部裝置清除」。搜尋時不會從連結下載原檔。</p>
 <p><strong>檔案原檔、裝置上的儲存位置及讀取權限、讀取的正文、自動產生的封面及位元序列，均不會納入同步、備份或 MCP 分享。</strong> 卡片上記錄的分享網址及標題會納入一般同步、JSONL、JSON 和 CSV。舊版的本機檔案卡片也可能包含檔案名稱、大小、更新時間、用於比對的雜湊值及「供其他裝置開啟的連結」。</p>
-<p>設定好雲端連結後，您可選擇「本機檔案」→「移除舊副本或本機連結」，移除舊版儲存的副本或參照。當永久刪除卡片的變更套用至裝置時，該裝置上的封面、搜尋資訊及舊版的副本或參照也會一併刪除。已上傳至 Google 雲端硬碟的原檔以及您裝置上的原始檔案都會保留。</p>
+<p>設定好雲端連結後，您可選擇「本機檔案」→「移除舊副本或本機連結」，移除舊版儲存的副本或參照。當永久刪除卡片的變更套用至裝置時，該裝置上的封面、搜尋資訊及舊版的副本或參照也會一併刪除。已上傳至 Google 雲端硬碟或 Dropbox 的原檔以及您裝置上的原始檔案都會保留。</p>
 <h3>影片縮圖</h3>
 <p>自 0.19.9 起，透過擴充功能儲存 YouTube 或 Niconico 影片播放頁面，或在啟用網站連動後重新開啟已儲存的影片時，TrueFav 會核對網頁中繼資料中的圖片來源和影片 ID。只有相符的縮圖網址才會記錄在卡片中。該網址會納入一般同步與備份，不會透過 MCP 分享。</p>
 <p>只在網頁版貼上影片網址不會擷取縮圖。顯示已儲存的縮圖時，瀏覽器會直接連線至圖片提供方，不會傳送參照網址。TrueFav 不會自動附加圖片檔案。手動附加的圖片會優先顯示，編輯時移除的縮圖不會自動還原。</p>
@@ -653,7 +661,7 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <a href="#privacy-zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a>
 <a href="#privacy-zh-TW" lang="zh-TW" hreflang="zh-TW">繁體中文</a></nav>
 <h1>TrueFav プライバシーポリシー</h1>
-<p>対象はTrueFav 0.23.2・0.23.1・0.23.0・0.22.4・0.22.3・0.22.2・0.22.1・0.22.0・0.21.5・0.21.4・0.21.3・0.21.2・0.21.1・0.21.0・0.20.6・0.20.5・0.20.4・0.20.3・0.20.2・0.20.1・0.20.0のWeb版・ブラウザ拡張と、任意で追加できる専用拡張「TrueFav New Tab」1.1.4・1.1.3・1.1.2・1.1.1・1.1.0・1.0.0です。TrueFav 0.19.9・0.19.8・0.19.7・0.19.6・0.19.5・0.19.4・0.19.3・0.19.2・0.19.1・0.19.0のWeb版・ブラウザ拡張、TrueFav 0.18.5・0.18.4・0.18.3のChrome拡張、TrueFav 0.18.2のブラウザ拡張、公開中のWeb版・PWA、単体デモ、TrueFav MCPにも適用します。2026年12月15日作成、同月24日更新。</p>
+<p>対象はTrueFav 0.23.3・0.23.2・0.23.1・0.23.0・0.22.4・0.22.3・0.22.2・0.22.1・0.22.0・0.21.5・0.21.4・0.21.3・0.21.2・0.21.1・0.21.0・0.20.6・0.20.5・0.20.4・0.20.3・0.20.2・0.20.1・0.20.0のWeb版・ブラウザ拡張と、任意で追加できる専用拡張「TrueFav New Tab」1.1.5・1.1.4・1.1.3・1.1.2・1.1.1・1.1.0・1.0.0です。TrueFav 0.19.9・0.19.8・0.19.7・0.19.6・0.19.5・0.19.4・0.19.3・0.19.2・0.19.1・0.19.0のWeb版・ブラウザ拡張、TrueFav 0.18.5・0.18.4・0.18.3のChrome拡張、TrueFav 0.18.2のブラウザ拡張、公開中のWeb版・PWA、単体デモ、TrueFav MCPにも適用します。2026年12月15日作成、同月24日更新。</p>
 <p><strong>普段の保存や一覧での検索では、カードやメモの内容、検索語をTrueFavの開発者に送りません。</strong> カードや検索用の記事本文はお使いのブラウザに保存します。クラウド同期、自動バックアップ、AIへの共有、MCP用ファイルの自動更新、週次のリンク確認は初期設定でオフです。 「最近開いたカード」は初期オフです。有効にした場合は、この端末のプロファイルにカードの識別情報を最大30件記録します。履歴はいつでも消去でき、同期・バックアップ・AI共有には含めません。</p>
 <ul><li><strong>端末間の同期</strong>　ブラウザから選んだ保存先に直接送ります。同期するデータはTrueFavの公式サーバーを経由しません。</li><li><strong>公式のクラウドAI連携</strong>　TrueFavの公式サーバーは共有内容を一時的に読み取り、AIからの検索や変更依頼を処理します。<strong>カードやメモの内容は公式サーバーに保存しません。</strong> 接続に必要な認証情報や有効期限などは保管します。共有ファイルと変更依頼はご自身のGoogle DriveかDropboxに保存され、検索結果はAIの会話履歴に残ることがあります。</li><li><strong>外部サイトへの接続</strong>　同期やAI連携を使わなくても、画像の表示、投稿情報の取得、リンク確認などで外部サイトに接続します。Web版の配信元や接続先にはIPアドレス、時刻、ブラウザ情報などが伝わる場合があります。</li></ul>
 <h2>保存する情報と目的</h2>
@@ -674,12 +682,14 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <p>メモを空にしても、以前のメモは同期が完了するか、カードを完全削除するまで端末に残ることがあります。同期を使わない場合も同様です。比較用の記録はクラウドへの送信、JSONL バックアップ、MCP 用の書き出しには含めません。</p>
 <h3>ファイルカード</h3>
 <p>クラウドのリンクは共有用の文字列を含むURLのまま保存します。拡張版で開いているファイルを保存するときは、URLとタブ名から名前や形式を判定します。「プレビュー」「クラウドで開く」を押すとリンク先を別タブで開きます。リンクを貼り付けただけではファイルを取得しません。対象サービスは週次のリンク確認から除外しますが、手動のリンク確認では通信する場合があります。</p>
-<p><strong>ファイルの本体をGoogle Driveに送るのは、接続中に「Driveにアップロード」を選び、保存を実行したときです。</strong> 100 MiB以下のファイルを、接続中のマイドライブ直下の非共有フォルダー <code>TrueFav Originals</code> に保存します。同じ内容の原本を再利用するため、SHA-256による照合値もDriveに記録します。DropboxとOneDriveのファイルはリンクだけを登録できます。</p>
-<p>「表紙と検索情報」を作る場合、次のどちらかで利用者が指定したファイルを読みます。</p>
-<ul><li><strong>同じファイルを選ぶ</strong>　手元のファイルをブラウザで読み取ります。アップロードしません。誤ってバックアップや同期記録を使わないよう、ファイル形式も確認します。</li><li><strong>Driveから作成</strong>　TrueFavにアクセスを許可した対象ファイルを、接続中のGoogle Driveから手動で取得します。上限は16 MiBです。</li></ul>
+<p><strong>ファイルの本体をGoogle Driveに送るのは、接続中に「Driveにアップロード」を選び、保存を実行したときです。</strong> 100 MiB以下のファイルを、接続中のマイドライブ直下の非共有フォルダー <code>TrueFav Originals</code> に保存します。同じ内容の原本を再利用するため、SHA-256による照合値もDriveに記録します。OneDriveのファイルはリンクで登録します。</p>
+<p><strong>Dropboxへの原本の保存</strong>　メインでDropboxに接続し、ファイルを選んで保存を確定すると、専用アプリフォルダー内の <code>TrueFav Originals</code> に100 MiB以下の原本を保存します。ファイル名の先頭に内容のSHA-256照合値を付け、名前と内容が同じ原本は再利用します。カードに記録するのはTrueFavで使うファイル識別子です。識別子はカードとともに同期・バックアップされます。このカードはAI共有から除外します。</p>
+<p>TrueFavは共有リンクの発行や権限の変更を行いません。Dropboxが共有中と示す保存先は使いませんが、親フォルダーに設定済みの閲覧用リンクなどをすべて検出できるとは限りません。保存前に親フォルダーの共有範囲も確認してください。</p>
+<p>「表紙と検索情報」を作るときは、選んだ方法で指定のファイルを読みます。</p>
+<ul><li><strong>同じファイルを選ぶ</strong>　手元のファイルをブラウザで読み取ります。アップロードしません。誤ってバックアップや同期記録を使わないよう、ファイル形式も確認します。</li><li><strong>Driveから作成</strong>　TrueFavにアクセスを許可した対象ファイルを、接続中のGoogle Driveから手動で取得します。上限は16 MiBです。</li><li><strong>Dropboxから作成</strong>　同じDropboxに接続し、TrueFavからアップロードした原本を手動で取得します。「Dropboxから原本を保存」では、指定した原本を端末にダウンロードできます。</li></ul>
 <p>ブラウザ内にはファイル名、サイズ、照合値、生成できた小さな表紙と検索用のビット列を保存します。ビット列は、文中の文字の組み合わせをハッシュ値に変換して記録したもので、特定の言葉が含まれるかを推測できます。表紙からは内容の一部が見えます。共用の端末では扱いに注意し、不要になったら「表紙と検索情報」→「この端末から消す」を使ってください。検索時にリンク先の原本は取得しません。</p>
 <p><strong>ファイルの原本、端末の保存場所や読み取り権限、読み取った本文、自動生成した表紙やビット列は、同期・バックアップ・MCP共有に含めません。</strong> カードに記録した共有URLやタイトルは通常の同期・JSONL・JSON・CSVに含まれます。旧版の端末ファイルカードには、名前・サイズ・更新日時・照合値や「別の端末で開くリンク」も含まれる場合があります。</p>
-<p>旧版で保存したコピーや参照は、クラウドへのリンクを設定した後に「端末のファイル」→「旧コピー・参照を削除」で取り除けます。カードの完全削除が反映された端末では表紙や検索情報、旧版のコピーや参照も削除します。Google Driveにアップロードした原本や手元のファイルは残ります。</p>
+<p>旧版で保存したコピーや参照は、クラウドへのリンクを設定した後に「端末のファイル」→「旧コピー・参照を削除」で取り除けます。カードの完全削除が反映された端末では表紙や検索情報、旧版のコピーや参照も削除します。Google DriveやDropboxにアップロードした原本や手元のファイルは残ります。</p>
 <h3>動画のサムネイル</h3>
 <p>0.19.9以降では、拡張版でYouTubeやニコニコ動画の視聴ページを保存するときや、連携中に保存済みの動画を開き直したとき、ページのメタタグにある画像の配信元と動画IDを照合します。一致した場合だけサムネイルのURLをカードに記録し、通常の同期とバックアップに含めます。画像URLはMCPの共有対象から除きます。</p>
 <p>Web版に動画のURLを貼り付けるだけでは取得しません。保存済みの画像を表示するときは、ブラウザが参照元を送らずに画像の配信元に直接接続します。画像ファイルは自動で添付しません。手動添付を優先し、編集で外した画像は自動で戻しません。</p>
@@ -759,7 +769,7 @@ body:has(#privacy-zh-TW:target) header nav[lang="zh-TW"] {display:flex}
 <p>関連資料　<a href="#continuity">開発終了時の保守方針とデータの移行</a>・<a href="#license">ライセンス</a></p>
 <a href="#privacy">先頭に戻る ↑</a></section>
 <section id="continuity"><h1>TrueFavの保守方針とデータの引っ越し</h1>
-<p>TrueFav 0.23.2で、将来の開発終了や配信停止に備えるための案内です。0.18.5をお使いの場合、以下の「AI連携」と「バックアップとデータ管理」はどちらも「データ管理」にあります。</p>
+<p>TrueFav 0.23.3で、将来の開発終了や配信停止に備えるための案内です。0.18.5をお使いの場合、以下の「AI連携」と「バックアップとデータ管理」はどちらも「データ管理」にあります。</p>
 <p>追加プロファイルを使っている場合はそれぞれの一覧を開いてバックアップを作ります。メインのバックアップに他のプロファイルは含みません。端末認証の設定は引き継げません。別の端末で同期した一覧を開くためのパスワードは再発行できません。バックアップを暗号化して書き出した場合はファイル専用のパスワードも必要です。通常のJSONLや閲覧用HTMLは平文なので自分だけが開ける場所に保管してください。同期停止後も端末内とクラウドの <code>TrueFav-Profiles</code> に以前のデータが残ります。</p>
 <p><strong>配信が止まった後も記録を読みたい場合</strong>は、あらかじめ「バックアップとデータ管理」で「オフライン閲覧用HTMLを保存」を選びます。自分で書き出した <code>.html</code> をJavaScriptが動くブラウザで開くと、ネット接続やTrueFavのインストールなしで、書き出した時点の投稿・メモ・記事本文を検索し、手動で添付した画像を見られます。暗号化されていないので自分だけが開ける場所に保管してください。</p>
 <p><strong>編集や追加を続けたい場合</strong>は、ライブラリ全体のJSONLと、動作を確認したTrueFav本体の配布ZIPを手元に残します。ZIPにはPCでWeb版を起動するためのファイルが入っています。個人のカードはZIPに含まれません。0.19.7以降は「バックアップとデータ管理」→「ファイルを選んで取り込む」で閲覧用HTMLを直接復元できます。以前の版では、自分で書き出したHTMLを開いて「復元用JSONLを保存」を押し、そのJSONLを取り込みます。</p>
@@ -805,7 +815,8 @@ node mcp/server.mjs --file &quot;C:/Backup/truefav.jsonl&quot; --articles --memo
 <h3>クラウド上で確認する場所</h3>
 <ul><li>remoteStorage は非公開の <code>/truefav/</code></li><li>Google Drive はマイドライブ内の <code>remotestorage/truefav/</code></li><li>Dropbox は専用アプリフォルダー内の <code>remotestorage/truefav/</code></li></ul>
 <p>いずれも <code>posts/</code> にカード、<code>articles/</code> に検索用本文や削除記録が入ります。手動で書き出したファイルや自動バックアップのコピーは別に残ります。</p>
-<p>「Driveにアップロード」で保存した原本は、マイドライブ直下の <code>TrueFav Originals</code> にあります。同期の解除、カードの削除、同期用フォルダーの削除では消えません。サービスの利用を終える前に必要な原本を別の場所へ退避し、移行したリンクが開けるか確認してください。</p>
+<p>アップロードした原本の保存先は <code>TrueFav Originals</code> です。Google Driveではマイドライブ直下、Dropboxでは専用アプリフォルダー内にあります。同期の解除、カードの削除、同期用の <code>remotestorage/truefav/</code> の削除だけでは原本は消えません。Dropboxの専用アプリフォルダー全体を削除すると原本も失われます。</p>
+<p>利用を終える前に必要な原本を別の場所へ退避してください。Dropboxに直接保存したカードの識別子はTrueFav専用です。同じDropboxに接続して「Dropboxから原本を保存」を使うか、Dropboxで原本を取り出してください。リンクで保存した資料は移行先でも開けるか確認してください。</p>
 <h2>開発終了を決めたときの運営者の対応</h2>
 <p>計画的に開発を終了する場合、運営者は次の順で案内します。</p>
 <ol><li>配布ページやリリースのお知らせで、終了する対象と時期を示します。更新・不具合対応、ストア配布、Web版の配信、クラウド認証を分けて案内します。</li><li>配信や認証を停止する前に、利用者が書き出しと復元を試せるようにします。最終版の対応環境、既知の不具合、入手できる配布物、移行手順とデータ形式を案内します。</li><li>保守を引き継ぐ場合は、引き継ぎ先と今後の配布場所を明示します。ビルド・検証手順と互換性の情報を整理し、公開物に秘密鍵、トークン、利用者のバックアップを含めません。</li></ol>
@@ -814,7 +825,7 @@ node mcp/server.mjs --file &quot;C:/Backup/truefav.jsonl&quot; --articles --memo
 <p><a href="#privacy">プライバシーポリシー</a> · <a href="#license">利用条件</a></p></section>
 <section id="license"><h1>ライセンス</h1>
 <div id="assets"><h2>TrueFav の素材の利用条件</h2>
-<p>TrueFav 0.23.2 の独自コード、文書、以下の独自のデモ素材は <a href="#mit">MITライセンス</a> で利用できます。改変や商用利用、再配布の際には、著作権表示と許諾文を残してください。同梱の <code>LICENSE.txt</code> をそのまま添えると両方を残せます。</p>
+<p>TrueFav 0.23.3 の独自コード、文書、以下の独自のデモ素材は <a href="#mit">MITライセンス</a> で利用できます。改変や商用利用、再配布の際には、著作権表示と許諾文を残してください。同梱の <code>LICENSE.txt</code> をそのまま添えると両方を残せます。</p>
 <p>暗号化したプロファイルをメモリ内で扱うため、fake-indexeddb（Apache-2.0）のタスク実行部分をブラウザ用に変更して同梱しています。ライセンスは配布物の <code>THIRD_PARTY_LICENSES.txt</code> に収録しています。</p>
 <h3>MITで利用できるデモ素材</h3>
 <ul><li>デモカードの架空の文章、タグ、メモ、挿絵は <code>src/ui/demo.ts</code> にあります。部屋、海辺、文字、コーヒー、湖の挿絵はコード内のSVGで描いています。</li><li>「夕暮れの湖」は、山と空、湖面の光をプログラムで描いた無音の動画です。元の写真、外部の映像、音楽は使っていません。制作スクリプトは <code>scripts/make-demo-video.py</code>、動画は <code>public/instagram-demo.mp4</code> です。</li><li>動画の2秒地点から作った表紙は <code>src/ui/demo-cover.ts</code> にあります。MCP単体版にはこの表紙とデモカードが含まれ、動画ファイルは含まれません。</li></ul>
@@ -1394,5 +1405,5 @@ Simple Icons 16.41.0 (pixiv, YouTube, Niconico, Instagram, TikTok)
 https://github.com/simple-icons/simple-icons/tree/16.41.0 (CC0-1.0)
 Trademarks belong to their respective owners. See https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md
 </pre></section>
-<footer>TrueFav 0.23.2　<a href="#privacy">先頭に戻る</a></footer>
+<footer>TrueFav 0.23.3　<a href="#privacy">先頭に戻る</a></footer>
 </main></body></html>
