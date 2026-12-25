@@ -10,6 +10,7 @@
 @media(prefers-color-scheme:dark){:root{--bg:#211c1a;--ink:#f9ede3;--accent:#ffb898;--line:#51443e}}
 body{max-width:42rem;margin:auto;padding:2rem 6vw;background:var(--bg);color:var(--ink);font:1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}
 h1,h2,h3{line-height:1.4;letter-spacing:-.02em}
+h3[id]{scroll-margin-top:1rem}
 h1{font-size:1.75rem;margin:0} h2{margin:.3rem 0} h3{font-size:1.1rem;margin:1.7rem 0 .4rem}
 nav{display:flex;gap:.2rem 1.25rem;flex-wrap:wrap;margin:1.2rem 0}
 nav a{padding:.45rem 0}
@@ -27,7 +28,8 @@ p{margin:.5rem 0 1.05rem}
 <main>
 <article id="ja" lang="ja">
 <h2>プライバシーポリシー</h2>
-<small>TrueFav · Android 0.13.0 · 2026-12-24</small>
+<small>TrueFav · Android 0.13.0 · 2026-12-25</small>
+<p><a href="#delete">カードやメモを完全に削除する手順</a></p>
 <h3>端末に保存する情報</h3>
 <p>TrueFavはAndroid版の保存・整理・検索のため、共有や入力で受け取ったURL、記事、メモ、画像、ファイル情報、タグ、下書きや設定を端末に保存します。TrueFavのアカウントは不要です。端末内の検索語やライブラリを検索のために運営へ送りません。広告配信やデータ販売は行いません。 「最近開いたカード」は初期オフです。有効にした場合は、この端末のプロファイルにカードの識別情報を最大30件記録します。履歴はいつでも消去でき、同期・バックアップ・AI共有には含めません。 「今日」のメモは通常のメモとして保存します。「あとで見る」「続きから」の指定と再表示する日付は、同期を使う場合はカードと一緒に同期します。保存カレンダーやタグの集計は端末上で行います。</p>
 <h3>ウィジェットと本人確認</h3>
@@ -46,8 +48,16 @@ p{margin:.5rem 0 1.05rem}
 <p>「他のアプリで保存」を選ぶと、指定したファイルを選択先のアプリが一時的に読み取れるようになります。保存先や共有範囲はそのアプリで確認してください。TrueFavは保存後のリンクを自動で受け取りません。</p>
 <h3>AI連携は任意です</h3>
 <p>AIと共有する場合は、選んだ内容を自分のクラウドに保存し、接続したAIに検索結果などを渡します。公式MCPサーバーは検索や変更依頼のために内容を一時処理し、カード・メモ本文を保管せず、接続に必要な認証情報や期限などを保管します。個別に許可した画像リンクをAIが開くとphixivなどにも通信します。AI側での履歴保存や学習への利用は提供元と設定によります。独自サーバーを選ぶ場合はその管理者の方針をご確認ください。</p>
-<h3>保存期間と削除方法</h3>
-<p>端末の内容は削除するまで残ります。ゴミ箱のカードは30日間復元でき、期限後の一覧更新時に削除を処理します。同期中は他端末にも反映されます。アプリのデータ消去前に、必要なデータを退避し、同期とAI連携を解除してください。公式MCPは解除を受けると接続情報を削除し、検索用ファイルの削除を試みます。解除に失敗したら再試行し、必要に応じてクラウド側の許可を取り消してください。クラウドの残存ファイル、変更依頼、バックアップ、書き出したファイルやAIの履歴はそれぞれの保存先で削除してください。</p>
+<h3 id="delete">カードやメモを完全に削除する手順</h3>
+<p>一覧で削除したいカードやメモを長押しし、「ゴミ箱に移す」を選んで確認します。検索欄の下にある「ゴミ箱」のアイコンを押し、対象の「完全に削除」を選んで確認します。本文、添付画像、端末内のオフライン用コピーも削除され、ゴミ箱からは復元できなくなります。</p>
+<h3>保存期間と同期先への反映</h3>
+<p>端末に保存したカードは削除するまで残ります。ゴミ箱に移しただけなら30日間は復元できます。その後は一覧を次に読み込んだときに削除を処理します。削除は同期が成功すると同じ保存先の他の端末にも順次反映されます。同期の解除だけではデータは消えません。古いコピーからの復活を防ぐため、種類、ID、削除日時の記録が残ります。Xの投稿はIDから元の投稿を特定できる場合があります。</p>
+<h3>カードを削除しても残るもの</h3>
+<p>端末やクラウドのファイル原本、他のアプリに渡したファイル、別のプロファイルのコピー、作成済みのバックアップや書き出し、クラウドの変更履歴やゴミ箱は別に管理してください。端末内の自動バックアップは最大3世代で、自動バックアップを停止しても消えません。</p>
+<h3>AIに共有したデータを削除するには</h3>
+<p>ゴミ箱に移したカードは、次にAI共有の更新が成功すると検索対象から外れます。共有全体をやめるには、メインで「設定」→「クラウドでAIと共有（MCP）」→「接続を解除」を選びます。公式MCPサーバーは解除要求を受けると接続情報を削除し、クラウドの検索用ファイルの削除を試みます。失敗した場合は再試行し、必要に応じてクラウド側でも許可を取り消してください。残ったファイル、変更依頼、AIの会話履歴は各保存先で削除してください。</p>
+<h3>アプリのデータを消去する前に</h3>
+<p>必要なデータを退避し、同期先にも削除を反映したい場合は同期の完了を確認してから、同期とAI連携を解除してください。端末のアプリデータの消去やアンインストールだけではクラウドのデータは削除されません。</p>
 <h3>運営・お問い合わせ</h3>
 <p>運営はTrueFavです。データの取り扱いや削除のご相談は下記へお願いします。パスワード、認証コード、保存した情報の原文は送らないでください。</p>
 <p><a href="mailto:truefav-support@googlegroups.com">truefav-support@googlegroups.com</a></p>
@@ -55,7 +65,8 @@ p{margin:.5rem 0 1.05rem}
 </article>
 <article id="en" lang="en">
 <h2>Privacy policy</h2>
-<small>TrueFav · Android 0.13.0 · 2026-12-24</small>
+<small>TrueFav · Android 0.13.0 · 2026-12-25</small>
+<p><a href="#delete-en">How to permanently delete cards and notes</a></p>
 <h3>What stays on your device</h3>
 <p>TrueFav for Android stores links, articles, notes, images, file information, tags, drafts and preferences on your device to help you save, organize and find them. No TrueFav account is required. Local search does not send your query or library to the developer. TrueFav serves no ads and does not sell data. Recent cards is off by default. When enabled, your profile on this device keeps references to up to 30 cards. You can clear this history at any time. It is excluded from sync, backups and AI sharing. Daily notes are saved as regular notes. For later, Continue and reminder dates sync with cards when you enable sync. The calendar and tag summaries are calculated on your device.</p>
 <h3>Widgets and device authentication</h3>
@@ -74,8 +85,16 @@ p{margin:.5rem 0 1.05rem}
 <p>If you choose to save with another app, that app receives temporary read access to the file you select. Check the destination and sharing settings in that app. TrueFav does not automatically receive a link after saving.</p>
 <h3>Optional AI connections</h3>
 <p>Selected content is stored in your cloud and search results can reach your connected AI. The official MCP service temporarily processes searches and change requests. It stores credentials and expiration information for connections without retaining card or note content. If an AI opens an individually authorized image link, it may contact phixiv or other image hosts. AI history and training practices depend on your provider and settings. Check the operator’s policy if you select a custom server.</p>
-<h3>Retention and deletion</h3>
-<p>Local data stays until you delete it. Cards in Trash can be restored for 30 days. A library refresh after that period processes their deletion. These changes can sync across devices. Back up what you need and disconnect sync and AI before clearing app data. On receiving a disconnect request, the official MCP service deletes connection information and attempts to delete search files. If this fails, retry and revoke cloud access as needed. Remove remaining cloud files, requests, backups, exports and AI history separately at their respective locations.</p>
+<h3 id="delete-en">How to permanently delete cards and notes</h3>
+<p>Touch and hold a card or note in the list, select “Move to trash” and confirm. Tap the “Trash” icon below the search box, select “Delete forever” for that item and confirm. This removes its text, attached images and local offline copy. You can no longer restore it from the trash.</p>
+<h3>Retention and sync</h3>
+<p>Cards stay on your device until deleted. You can restore an item for 30 days after moving it to the trash. After that, TrueFav processes deletion the next time the list loads. Deletions reach other devices using the same storage as each sync succeeds. Disconnecting sync leaves the data in place. To prevent old copies from returning, TrueFav keeps the item type, ID and deletion time. A post ID can identify the original post on X.</p>
+<h3>What remains after deletion</h3>
+<p>Manage original files on your device or in the cloud, files sent to other apps, copies in other profiles, existing backups and exports, and cloud version history and trash separately. Your device keeps up to three automatic backups. Turning off automatic backups leaves existing copies in place.</p>
+<h3>How to remove data shared with AI</h3>
+<p>Items in the trash drop out of AI search after the next successful sharing update. To stop sharing altogether, in your main profile open Settings → Share with AI via cloud storage (MCP) → Disconnect. When the official MCP server receives the request, it deletes the connection details and attempts to remove the search files from your cloud storage. If this fails, try again and revoke cloud access if necessary. Delete any remaining files, change requests and AI chat history where they are stored.</p>
+<h3>Before clearing app data</h3>
+<p>Save anything you need. If you want deletions to reach your cloud storage, wait for sync to finish. Then disconnect sync and AI sharing. Clearing app data or uninstalling the app leaves cloud data in place.</p>
 <h3>Operator and contact</h3>
 <p>TrueFav operates this app. Contact us below about data use or deletion. Please omit passwords, access codes and private content.</p>
 <p><a href="mailto:truefav-support@googlegroups.com">truefav-support@googlegroups.com</a></p>
@@ -83,7 +102,8 @@ p{margin:.5rem 0 1.05rem}
 </article>
 <article id="ko" lang="ko">
 <h2>개인정보 처리방침</h2>
-<small>TrueFav · Android 0.13.0 · 2026-12-24</small>
+<small>TrueFav · Android 0.13.0 · 2026-12-25</small>
+<p><a href="#delete-ko">카드와 메모를 영구 삭제하는 방법</a></p>
 <h3>기기에 저장되는 정보</h3>
 <p>Android용 TrueFav는 사용자가 공유하거나 입력한 URL, 글, 메모, 이미지, 파일 정보, 태그, 임시 저장 내용과 설정을 기기에 저장해 정리와 검색에 사용합니다. TrueFav 계정이 필요 없습니다. 기기 내 검색 시 검색어와 보관함을 운영자에게 전송하지 않습니다. 광고를 표시하거나 데이터를 판매하지 않습니다. 최근에 열어 본 카드는 기본적으로 꺼져 있습니다. 켜면 이 기기의 프로필에 최대 30개의 카드 식별 정보가 기록됩니다. 언제든지 기록을 지울 수 있으며 동기화, 백업 및 AI 공유에는 포함되지 않습니다. 오늘의 메모는 일반 메모로 저장합니다. 동기화를 켜면 나중에 보기, 이어 보기 설정과 다시 볼 날짜가 카드와 함께 동기화됩니다. 저장 달력과 태그 통계는 기기에서 계산합니다.</p>
 <h3>위젯과 기기 인증</h3>
@@ -102,8 +122,16 @@ p{margin:.5rem 0 1.05rem}
 <p>다른 앱으로 저장하면 선택한 앱에 지정한 파일을 일시적으로 읽을 권한을 부여합니다. 해당 앱에서 저장 위치와 공유 범위를 확인하세요. 저장 후 링크가 TrueFav로 자동 전달되지는 않습니다.</p>
 <h3>선택 사항인 AI 연결</h3>
 <p>공유할 내용을 내 클라우드에 저장하며 검색 결과 등이 연결한 AI에 전달됩니다. 공식 MCP 서버는 검색과 변경 요청을 위해 일시적으로 내용을 처리합니다. 카드나 메모 본문은 보관하지 않으며 연결에 필요한 인증 정보와 만료일 등을 보관합니다. AI가 개별 허용된 이미지 링크를 열면 phixiv 등에 접속할 수 있습니다. 기록 보관과 학습에 이용되는지는 AI 제공업체와 설정에 따라 다릅니다. 별도 서버를 이용하면 운영자의 정책을 확인하세요.</p>
-<h3>보관 및 삭제</h3>
-<p>기기 데이터는 삭제할 때까지 남습니다. 휴지통의 카드는 30일간 복원할 수 있으며 이후 목록을 새로 고칠 때 삭제 처리됩니다. 변경 내용은 다른 기기에도 동기화될 수 있습니다. 앱 데이터를 지우기 전에 필요한 내용을 백업하고 동기화와 AI 연결을 해제하세요. 공식 MCP는 해제 요청을 받으면 연결 정보를 삭제하고 검색 파일 삭제를 시도합니다. 실패하면 다시 시도하고 필요시 클라우드 접근 권한을 취소하세요. 남은 클라우드 파일, 변경 요청, 백업, 내보낸 파일과 AI 기록은 각 저장 위치에서 삭제하세요.</p>
+<h3 id="delete-ko">카드와 메모를 영구 삭제하는 방법</h3>
+<p>목록에서 카드나 메모를 길게 누르고 “휴지통으로 이동”을 선택한 뒤 확인하세요. 검색창 아래의 “휴지통” 아이콘을 누르고 해당 항목의 “영구 삭제”를 선택한 뒤 확인하세요. 본문과 첨부 이미지, 기기에 저장된 오프라인 사본도 삭제되며 휴지통에서 복원할 수 없습니다.</p>
+<h3>보관 기간과 동기화</h3>
+<p>기기에 저장된 카드는 삭제할 때까지 남습니다. 휴지통으로 옮긴 뒤 30일 동안 복원할 수 있습니다. 이후에는 다음에 목록을 불러올 때 삭제를 처리합니다. 같은 저장소를 사용하는 다른 기기에도 동기화가 성공할 때마다 삭제가 반영됩니다. 동기화 연결을 해제해도 데이터는 남습니다. 이전 사본이 다시 나타나지 않도록 종류, ID, 삭제 시각을 기록합니다. X 게시물의 ID로 원본 게시물을 식별할 수 있습니다.</p>
+<h3>카드를 삭제해도 남는 데이터</h3>
+<p>기기나 클라우드의 원본 파일, 다른 앱으로 보낸 파일, 다른 프로필의 사본, 기존 백업과 내보낸 파일, 클라우드 버전 기록과 휴지통은 각각 별도로 관리하세요. 기기에 자동 백업이 최대 3개까지 남으며 자동 백업을 꺼도 기존 백업은 삭제되지 않습니다.</p>
+<h3>AI와 공유한 데이터 삭제 방법</h3>
+<p>휴지통으로 옮긴 카드는 다음에 AI 공유 업데이트가 성공하면 검색 대상에서 제외됩니다. 공유를 모두 중단하려면 메인 프로필에서 설정 → 클라우드로 AI와 공유(MCP) → 연결 해제를 선택하세요. 공식 MCP 서버가 요청을 받으면 연결 정보를 삭제하고 클라우드의 검색용 파일 삭제를 시도합니다. 실패하면 다시 시도하고 필요한 경우 클라우드에서도 권한을 취소하세요. 남은 파일, 변경 요청, AI 대화 기록은 각 저장소에서 삭제하세요.</p>
+<h3>앱 데이터를 지우기 전에</h3>
+<p>필요한 데이터를 따로 보관하세요. 클라우드에도 삭제를 반영하려면 동기화가 끝날 때까지 기다린 뒤 동기화와 AI 연결을 해제하세요. 앱 데이터를 지우거나 앱을 제거해도 클라우드 데이터는 남습니다.</p>
 <h3>운영자 및 문의</h3>
 <p>운영자는 TrueFav입니다. 정보 처리나 삭제 문의는 아래 주소를 이용하세요. 비밀번호, 인증 코드와 개인 자료는 보내지 마세요.</p>
 <p><a href="mailto:truefav-support@googlegroups.com">truefav-support@googlegroups.com</a></p>
@@ -111,7 +139,8 @@ p{margin:.5rem 0 1.05rem}
 </article>
 <article id="zh-CN" lang="zh-CN">
 <h2>隐私政策</h2>
-<small>TrueFav · Android 0.13.0 · 2026-12-24</small>
+<small>TrueFav · Android 0.13.0 · 2026-12-25</small>
+<p><a href="#delete-zh-CN">如何永久删除卡片和笔记</a></p>
 <h3>设备上的数据</h3>
 <p>TrueFav 安卓版将您分享或输入的网址、文章、笔记、图片、文件信息、标签、草稿和设置保存在设备上，供整理与搜索。无需注册 TrueFav 账号。本地搜索不会将搜索词或收藏库发送给开发者。我们不投放广告，也不出售数据。 “最近打开的卡片”默认关闭。开启后，此设备的配置文件会记录最多 30 张卡片的标识信息。历史记录可随时清除，不会同步、备份或与 AI 共享。 今日笔记按普通笔记保存。启用同步时，稍后查看、继续查看和提醒日期会随卡片同步。保存日历和标签统计在设备上生成。</p>
 <h3>小组件和身份验证</h3>
@@ -130,8 +159,16 @@ p{margin:.5rem 0 1.05rem}
 <p>选择使用其他应用保存时，您选定的应用将获得对指定文件的临时读取权限。请在该应用中确认保存位置和共享范围。TrueFav 不会自动收到保存后的链接。</p>
 <h3>可选的 AI 连接</h3>
 <p>选择分享的内容保存在您的云端，搜索结果等会传给您连接的 AI。官方 MCP 服务临时处理搜索和更改请求，不保留卡片和笔记正文，仅保存连接所需的凭据和有效期等。AI 打开单独授权的图片链接时可能会访问 phixiv 等网站。是否保留历史记录或用于训练取决于 AI 服务商及设置。使用自定义服务器时请查看其运营方政策。</p>
-<h3>保留与删除</h3>
-<p>设备数据保留至您主动删除。回收站中的卡片可在30天内恢复，到期后刷新列表时会处理删除操作。所做更改可能会同步到其他设备。清除应用数据前，请备份所需内容，并断开同步和 AI 连接。官方 MCP 收到断开请求后会删除连接信息，并尝试删除搜索文件。若失败请重试，必要时撤销云端授权。其余云端文件、更改请求、备份、导出文件和 AI 历史记录需分别到对应位置删除。</p>
+<h3 id="delete-zh-CN">如何永久删除卡片和笔记</h3>
+<p>在列表中长按卡片或笔记，选择“移到回收站”并确认。点按搜索框下方的“回收站”图标，在目标条目上选择“永久删除”并确认。正文、附加图片和本机离线副本也会被删除，无法再从回收站恢复。</p>
+<h3>保存期限与同步</h3>
+<p>本机卡片会一直保留到删除为止。移到回收站后可在 30 天内恢复。到期后，TrueFav 会在下次加载列表时处理删除。使用同一存储位置的其他设备会在各自同步成功后应用删除操作。断开同步不会删除数据。为防止旧副本重新出现，TrueFav 会保留条目类型、ID 和删除时间。通过 X 帖子的 ID 可能识别出原帖。</p>
+<h3>删除卡片后仍保留的数据</h3>
+<p>请分别管理本机或云端的原始文件、发送给其他应用的文件、其他配置文件中的副本、已有备份和导出文件，以及云端版本历史记录和回收站。本机最多保留 3 份自动备份，关闭自动备份不会删除已有备份。</p>
+<h3>如何删除与 AI 共享的数据</h3>
+<p>移到回收站的卡片将在下次 AI 共享更新成功后从搜索范围中移除。如要停止全部共享，请在主配置文件中选择“设置”→“通过云端与 AI 共享（MCP）”→“断开连接”。官方 MCP 服务器收到请求后会删除连接信息，并尝试删除云端的搜索文件。若失败，请重试，必要时在云端撤销授权。请在各自的存储位置删除剩余文件、修改请求和 AI 对话记录。</p>
+<h3>清除应用数据前</h3>
+<p>请先另存需要保留的数据。如需将删除操作同步到云端，请等同步完成后再断开同步和 AI 连接。仅清除应用数据或卸载应用不会删除云端数据。</p>
 <h3>运营方和联系方式</h3>
 <p>本应用由 TrueFav 运营。如有数据处理或删除方面的问题，请通过下方地址联系我们。请勿发送密码、验证码或私人内容。</p>
 <p><a href="mailto:truefav-support@googlegroups.com">truefav-support@googlegroups.com</a></p>
@@ -139,7 +176,8 @@ p{margin:.5rem 0 1.05rem}
 </article>
 <article id="zh-TW" lang="zh-TW">
 <h2>隱私權政策</h2>
-<small>TrueFav · Android 0.13.0 · 2026-12-24</small>
+<small>TrueFav · Android 0.13.0 · 2026-12-25</small>
+<p><a href="#delete-zh-TW">如何永久刪除卡片和筆記</a></p>
 <h3>裝置上的資料</h3>
 <p>TrueFav Android 版將您分享或輸入的網址、文章、筆記、圖片、檔案資訊、標籤、草稿及設定儲存在裝置中，方便整理和搜尋。無須註冊 TrueFav 帳戶。在裝置內搜尋時，不會將搜尋字詞或收藏庫傳給開發者。我們不刊登廣告，也不販售資料。 「最近開啟的卡片」預設關閉。啟用後，此裝置的設定檔會記錄最多 30 張卡片的識別資訊。可隨時清除記錄，記錄不會同步、備份或與 AI 共用。 今日筆記會以一般筆記儲存。啟用同步時，稍後查看、繼續查看和提醒日期會隨卡片同步。儲存日曆和標籤統計會在裝置上產生。</p>
 <h3>小工具和身分驗證</h3>
@@ -158,8 +196,16 @@ p{margin:.5rem 0 1.05rem}
 <p>選擇使用其他應用程式儲存時，您選用的應用程式會取得暫時讀取指定檔案的權限。請在該應用程式中確認儲存位置及分享範圍。TrueFav 不會自動收到儲存後的連結。</p>
 <h3>選用的 AI 連線</h3>
 <p>選擇分享的內容會儲存在您的雲端，搜尋結果等會傳給您連線的 AI。官方 MCP 服務會暫時處理搜尋和變更要求，不保留卡片及筆記內文，會儲存連線所需的憑證及有效期限等。AI 開啟個別授權的圖片連結時可能會連線至 phixiv 等網站。是否保留紀錄或用於訓練，取決於 AI 服務供應商及設定。使用自訂伺服器時請查閱營運者的政策。</p>
-<h3>保留和刪除</h3>
-<p>裝置資料會保留至您刪除為止。垃圾桶內的卡片可在30天內還原，期限過後重新整理清單時會處理刪除作業。變更可能會同步到其他裝置。清除應用程式資料前，請備份所需內容並中斷同步和 AI 連線。官方 MCP 收到中斷要求後會刪除連線資訊，並嘗試刪除搜尋檔案。若失敗請重試，必要時撤銷雲端授權。其餘雲端檔案、變更要求、備份、匯出檔案及 AI 紀錄需至各自的儲存位置刪除。</p>
+<h3 id="delete-zh-TW">如何永久刪除卡片和筆記</h3>
+<p>在清單中長按卡片或筆記，選擇「移到資源回收筒」並確認。點選搜尋欄下方的「資源回收筒」圖示，在目標項目上選擇「永久刪除」並確認。內文、附加圖片和裝置上的離線副本也會一併刪除，無法再從資源回收筒還原。</p>
+<h3>保存期限與同步</h3>
+<p>裝置上的卡片會保留到刪除為止。移到資源回收筒後可在 30 天內還原。到期後，TrueFav 會在下次載入清單時處理刪除。使用同一儲存位置的其他裝置會在各自同步成功後套用刪除操作。中斷同步不會刪除資料。為避免舊副本重新出現，TrueFav 會保留項目類型、ID 和刪除時間。透過 X 貼文的 ID 可能辨識出原始貼文。</p>
+<h3>刪除卡片後仍保留的資料</h3>
+<p>請分別管理裝置或雲端的原始檔案、傳送給其他應用程式的檔案、其他設定檔中的副本、既有備份與匯出檔案，以及雲端版本記錄和資源回收筒。裝置最多保留 3 份自動備份，關閉自動備份不會刪除現有備份。</p>
+<h3>如何刪除與 AI 共享的資料</h3>
+<p>移到資源回收筒的卡片會在下次成功更新 AI 共享資料後從搜尋範圍移除。如要停止所有共享，請在主要設定檔中選擇「設定」→「透過雲端與 AI 共享（MCP）」→「斷開連接」。官方 MCP 伺服器收到要求後會刪除連線資訊，並嘗試刪除雲端的搜尋檔案。若失敗，請重試，必要時在雲端撤銷授權。請在各自的儲存位置刪除剩餘檔案、變更要求和 AI 對話記錄。</p>
+<h3>清除應用程式資料前</h3>
+<p>請先另存需要保留的資料。如需將刪除操作同步到雲端，請等同步完成後再中斷同步與 AI 連線。僅清除應用程式資料或解除安裝不會刪除雲端資料。</p>
 <h3>營運者和聯絡方式</h3>
 <p>本應用程式由 TrueFav 營運。如有資料處理或刪除方面的問題，請透過下方地址聯絡我們。請勿傳送密碼、驗證碼或私人內容。</p>
 <p><a href="mailto:truefav-support@googlegroups.com">truefav-support@googlegroups.com</a></p>

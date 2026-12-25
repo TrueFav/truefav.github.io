@@ -2,7 +2,7 @@
 // カードの内容や共有 URL、認証の応答はここに保存しない。
 const scope = self.registration.scope;
 const prefix = 'truefav:' + scope + ':';
-const cacheName = prefix + "ddc4173c3ac845d0704c";
+const cacheName = prefix + "b60ae5569b1272ab0004";
 const assets = ["index.html","assets/index-DoptRpjS.css","assets/index-Dyp9gC2A.js","assets/pdf-reader.js","assets/pdf-worker.js","manifest.webmanifest","icons/180.png","icons/192.png","icons/512.png","privacy.html"].map((path) => new URL(path, scope).href);
 const index = new URL('index.html', scope).href;
 const shareTarget = new URL('share-target', scope).href;
