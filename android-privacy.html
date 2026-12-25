@@ -33,7 +33,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>ウィジェットと本人確認</h3>
 <p>ウィジェットを使うと、表示用のメモの抜粋などを端末内にも保存します。ホーム画面を見られる人にも内容が見えます。チェック操作はバックグラウンドで保存し、同期を設定した場合は同期します。端末認証にはAndroidの機能を使い、指紋や顔のデータをTrueFavは受け取りません。許可すると、固定タグや保存した検索の名前も表示します。保存した検索の検索語や条件をウィジェットには渡しません。ホームの「再発見」で画像を選ぶと、表示用の縮小画像を端末に保存します。許可済みの外部画像はアプリを開いたときに取得し、画像の配信元にIPアドレスと接続時刻が伝わります。</p>
 <h3>画像やサイトへの通信</h3>
-<p>新規導入時のメインではWebページ・動画・Xのサムネイルが初期オンです。表示時に画像の配信元に接続します。設定の「画像とサイトアイコン」で変更できます。アイコン、pixivのプレビュー、画像直リンクやphixivは個別の設定によります。リンク確認や画像の取得では、接続先にIPアドレス、時刻、要求したパスや作品IDなどが伝わります。更新確認を有効にするとGitHub Pagesに接続します。Androidでは、phixivによる表紙表示に加えて画像情報の照会もオンにした場合だけ、画像情報がないか読み込めなかった表示中の作品のIDをphixivに送ります。接続元のIPアドレスも伝わります。照会結果は一時的に使い、カードへの保存、同期、AI共有には使いません。</p>
+<p>新規導入時のメインではWebページ・動画・Xのサムネイルが初期オンです。表示時に画像の配信元に接続します。設定の「画像とサイトアイコン」で変更できます。アイコン、pixivのプレビュー、画像直リンクやphixivは個別の設定によります。リンク確認や画像の取得では、接続先にIPアドレス、時刻、要求したパスや作品IDなどが伝わります。更新確認を有効にするとGitHub Pagesに接続します。Androidでphixivの表示を有効にすると、作品IDを使った照会を別途許可できます。アプリ内では、表示中の作品の画像情報がない場合や読み込めない場合に照会します。ウィジェットごとに自動取得を許可すると、アプリを開いている間に「再発見」に選ばれた最大3件の画像情報を、作品を開かなくても必要に応じて照会します。phixivには作品ID、画像のパス、IPアドレスが伝わります。ウィジェット用の縮小画像は端末内に残ります。照会結果はカードに保存せず、同期やAI共有にも使いません。</p>
 <h3>下書きとオフライン用のコピー</h3>
 <p>下書きには本文、タイトル、リンク、画像、タグ、投稿者名、概要などが含まれます。プロファイルごとに最大20件を保存し、保存の確定や破棄、カードの完全削除で消去します。最後の編集から30日が過ぎた下書きは開くときや新規作成時に削除します。「オフラインで読む」で保存を選ぶと、表示したサイトからCookieや参照元を送らず本文または画像を取得します。画像の再読み込み時は通常と同じ配信元に接続します。本文（先頭5万文字まで）や縮小した静止画1枚と対応するURLを端末に保存します。詳細でコピーを削除するか、カードを完全に削除すると消えます。下書きもコピーも同期、AI共有、バックアップの対象外です。</p>
 <h3>画像の文字認識</h3>
@@ -61,7 +61,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>Widgets and device authentication</h3>
 <p>Widgets keep a local display copy of information such as note excerpts. Anyone who sees your home screen may see it. Checking a task saves it in the background and syncs it if enabled. Android handles device authentication. TrueFav does not receive your fingerprints or facial data. With your permission, widgets can also show pinned tags and saved search names. Widgets do not receive the search terms or filters for saved searches. If you turn on Rediscover thumbnails in a Home widget, the device stores small display copies. When the app is open, fetching permitted remote images shares your IP address and the time of access with the image host.</p>
 <h3>Images and websites</h3>
-<p>On a new installation, the main profile loads web, video and X thumbnails from their hosts by default. Change this under Images and site icons. Separate options cover site icons, pixiv previews, direct images and phixiv. Loading images and checking links can reveal your IP address, request time, path or artwork ID to the destination. Optional update checks contact GitHub Pages. On Android, if you enable both phixiv covers and the separate lookup option, the app sends phixiv the ID of a visible work when image details are missing or loading fails. phixiv also sees your IP address. Lookup results are temporary and are never added to cards, synced or shared with AI.</p>
+<p>On a new installation, the main profile loads web, video and X thumbnails from their hosts by default. Change this under Images and site icons. Separate options cover site icons, pixiv previews, direct images and phixiv. Loading images and checking links can reveal your IP address, request time, path or artwork ID to the destination. Optional update checks contact GitHub Pages. With phixiv covers enabled on Android, you can separately allow lookups by artwork ID. In the app, this checks visible works when image information is missing or loading fails. If you enable automatic lookup for a widget, the app can also look up missing images for up to three works in that widget’s Rediscover selection while the app is open, even if you never open those works. phixiv receives artwork IDs, image paths and your IP address. Widget thumbnails stay on the device. Lookup results are never added to cards, synced or shared with AI.</p>
 <h3>Drafts and offline copies</h3>
 <p>Drafts may include text, titles, links, images, tags, authors and summaries. TrueFav keeps up to 20 per profile and removes them when you save, discard or permanently delete the card. Drafts last edited over 30 days ago are removed when you open them or create a draft. Saving under “Read offline” fetches text or an image directly from the site shown without cookies or a referrer. Retrying an image contacts the usual image sources. TrueFav stores up to the first 50,000 characters or one reduced still image and the corresponding URLs on this device. Remove the copy in card details or permanently delete the card to erase it. Drafts and copies are excluded from sync, AI sharing and backups.</p>
 <h3>Text recognition</h3>
@@ -89,7 +89,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>위젯과 기기 인증</h3>
 <p>위젯은 메모 일부 등 표시할 내용을 기기에 별도로 보관합니다. 홈 화면을 보는 사람도 읽을 수 있습니다. 항목을 체크하면 백그라운드에서 저장하며 동기화를 설정한 경우 동기화합니다. 인증은 Android에서 처리하며 TrueFav는 지문이나 얼굴 정보를 받지 않습니다. 허용하면 고정 태그와 저장한 검색의 이름도 표시합니다. 저장한 검색어와 조건은 위젯에 전달하지 않습니다. 홈 위젯에서 다시 발견의 미리보기 이미지를 켜면 기기에 작은 이미지를 저장합니다. 앱이 열려 있을 때 허용한 외부 이미지를 가져오면 이미지 제공자에게 IP 주소와 접속 시각이 전달됩니다.</p>
 <h3>이미지와 웹사이트</h3>
-<p>새로 설치한 기본 프로필에서는 웹페이지, 동영상, X 썸네일을 기본으로 해당 서버에서 불러옵니다. 이미지 및 사이트 아이콘 설정에서 변경할 수 있습니다. 사이트 아이콘, pixiv 미리보기, 직접 연결 이미지와 phixiv는 별도로 설정합니다. 이미지 로드와 링크 확인 시 IP 주소, 요청 시각, 경로나 작품 ID 등이 해당 사이트에 전달될 수 있습니다. 업데이트 확인을 켜면 GitHub Pages에 접속합니다. Android에서는 phixiv 표지 표시와 별도의 이미지 정보 조회를 모두 켠 경우에만 이미지 정보가 없거나 불러오지 못한 화면 속 작품의 ID를 phixiv에 보냅니다. IP 주소도 전달됩니다. 조회 결과는 일시적으로만 사용하며 카드에 저장하거나 동기화하거나 AI에 공유하지 않습니다.</p>
+<p>새로 설치한 기본 프로필에서는 웹페이지, 동영상, X 썸네일을 기본으로 해당 서버에서 불러옵니다. 이미지 및 사이트 아이콘 설정에서 변경할 수 있습니다. 사이트 아이콘, pixiv 미리보기, 직접 연결 이미지와 phixiv는 별도로 설정합니다. 이미지 로드와 링크 확인 시 IP 주소, 요청 시각, 경로나 작품 ID 등이 해당 사이트에 전달될 수 있습니다. 업데이트 확인을 켜면 GitHub Pages에 접속합니다. Android에서 phixiv 표지 표시를 켜면 작품 ID 조회를 별도로 허용할 수 있습니다. 앱에서는 화면에 보이는 작품의 이미지 정보가 없거나 로드에 실패한 경우에 조회합니다. 위젯별로 자동 조회를 허용하면 앱이 열려 있는 동안 해당 위젯의 ‘다시 발견’에 선정된 작품을 직접 열지 않아도 최대 3개까지 필요한 이미지 정보를 조회합니다. phixiv에 작품 ID, 이미지 경로, IP 주소가 전달됩니다. 위젯 썸네일은 기기에만 보관됩니다. 조회 결과는 카드에 저장하거나 동기화하거나 AI와 공유하지 않습니다.</p>
 <h3>임시 저장본 및 오프라인 사본</h3>
 <p>임시 저장본에는 본문, 제목, 링크, 이미지, 태그, 작성자, 요약 등이 포함될 수 있습니다. 프로필당 최대 20건을 보관하며 저장을 확정하거나 초안을 버리거나 카드를 완전히 삭제하면 지웁니다. 마지막 편집 후 30일이 지난 초안은 해당 초안을 열거나 새 초안을 만들 때 삭제합니다. ‘오프라인에서 읽기’에서 저장을 선택하면 표시된 사이트에서 쿠키나 참조 페이지 정보 없이 본문이나 이미지를 가져옵니다. 이미지 다시 시도는 일반 표시 때와 같은 출처에 연결합니다. 본문(앞부분 최대 5만 자)이나 축소한 정지 이미지 한 장과 해당 URL은 이 기기에 저장됩니다. 카드 상세 정보에서 사본을 삭제하거나 카드를 완전히 삭제하면 지워집니다. 임시 저장본과 사본은 동기화, AI 공유, 백업에서 제외됩니다.</p>
 <h3>문자 인식</h3>
@@ -117,7 +117,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>小组件和身份验证</h3>
 <p>小组件会在设备上另存笔记摘录等显示内容。能看到主屏幕的人也能读到这些内容。勾选任务后会在后台保存，如已启用同步还会进行同步。Android 负责验证身份，TrueFav 不会获取指纹或面部数据。经您允许，还会显示置顶标签和已保存搜索的名称。小组件不会收到已保存搜索的搜索词或筛选条件。如果在主屏幕小组件的“重新发现”中开启缩略图，设备会保存缩略图副本。打开应用后获取已获允许的外部图片时，图片提供方会收到你的 IP 地址和访问时间。</p>
 <h3>图片和网站</h3>
-<p>首次安装时，主配置默认从相应服务器加载网页、视频和 X 的缩略图。您可以在图片与网站图标设置中更改。网站图标、pixiv 预览、图片直链和 phixiv 可分别设置。加载图片或检查链接会向目标网站提供 IP 地址、请求时间、路径或作品 ID 等信息。启用更新检查后会连接 GitHub Pages。在 Android 上，同时开启 phixiv 封面和单独的图片信息查询后，仅当屏幕上显示的作品缺少图片信息或加载失败时，才会将作品 ID 发送给 phixiv。phixiv 也会收到您的 IP 地址。查询结果仅供临时显示，不会存入卡片、同步或分享给 AI。</p>
+<p>首次安装时，主配置默认从相应服务器加载网页、视频和 X 的缩略图。您可以在图片与网站图标设置中更改。网站图标、pixiv 预览、图片直链和 phixiv 可分别设置。加载图片或检查链接会向目标网站提供 IP 地址、请求时间、路径或作品 ID 等信息。启用更新检查后会连接 GitHub Pages。在 Android 上启用 phixiv 封面后，可以单独允许通过作品 ID 查询。应用内的查询仅针对缺少图片信息或加载失败的屏幕可见作品。若为某个小组件开启自动获取，应用打开期间，即使您没有打开作品，也会按需查询该小组件“重新发现”选中的最多 3 件作品的图片信息。phixiv 会收到作品 ID、图片路径和 IP 地址。小组件缩略图仅保留在设备上。查询结果不会存入卡片、同步或分享给 AI。</p>
 <h3>草稿与离线副本</h3>
 <p>草稿可能包含正文、标题、链接、图片、标签、作者和摘要等。每个配置文件最多保存 20 份。保存、放弃或永久删除卡片时会清除相应草稿。最后编辑已超过 30 天的草稿会在打开该草稿或新建草稿时删除。在“离线阅读”中选择保存后，应用会直接从所示网站获取正文或图片，不发送 Cookie 或来源页面信息。重新加载图片时会连接正常显示图片时使用的来源网站。正文（最多前 5 万字）或一张缩小的静态图片及相应网址保存在此设备上。在卡片详情中删除副本或永久删除卡片即可清除副本。草稿和副本不参与同步、AI 共享或备份。</p>
 <h3>文字识别</h3>
@@ -145,7 +145,7 @@ p{margin:.5rem 0 1.05rem}
 <h3>小工具和身分驗證</h3>
 <p>小工具會在裝置上另存筆記摘錄等顯示內容。看得到主畫面的人也能讀到這些內容。勾選工作後會在背景儲存，若已啟用同步也會進行同步。Android 負責身分驗證，TrueFav 不會取得指紋或臉部資料。經您允許，還會顯示置頂標籤與已儲存搜尋的名稱。小工具不會收到已儲存搜尋的搜尋字詞或篩選條件。如果在主畫面小工具的「重新探索」中開啟縮圖，裝置會儲存縮圖副本。開啟應用程式後取得已允許的外部圖片時，圖片提供者會收到你的 IP 位址和存取時間。</p>
 <h3>圖片和網站</h3>
-<p>首次安裝時，主要設定檔預設會從來源網站載入網頁、影片和 X 的縮圖。您可在圖片與網站圖示設定中變更。網站圖示、pixiv 預覽、圖片直連和 phixiv 可個別設定。載入圖片或檢查連結會向目的地提供 IP 位址、請求時間、路徑或作品 ID 等資訊。啟用更新檢查後會連線至 GitHub Pages。在 Android 上，同時開啟 phixiv 封面和獨立的圖片資訊查詢後，只有在畫面上的作品缺少圖片資訊或載入失敗時，才會將作品 ID 傳送給 phixiv。phixiv 也會收到您的 IP 位址。查詢結果僅供暫時顯示，不會存入卡片、同步或分享給 AI。</p>
+<p>首次安裝時，主要設定檔預設會從來源網站載入網頁、影片和 X 的縮圖。您可在圖片與網站圖示設定中變更。網站圖示、pixiv 預覽、圖片直連和 phixiv 可個別設定。載入圖片或檢查連結會向目的地提供 IP 位址、請求時間、路徑或作品 ID 等資訊。啟用更新檢查後會連線至 GitHub Pages。在 Android 上啟用 phixiv 封面後，可另外允許透過作品 ID 查詢。應用程式內的查詢僅適用於缺少圖片資訊或載入失敗的畫面上可見作品。若為個別小工具開啟自動取得功能，應用程式開啟期間，即使您沒有開啟作品，也會視需要查詢該小工具「重新探索」選出的最多 3 件作品的圖片資訊。phixiv 會收到作品 ID、圖片路徑和 IP 位址。小工具的縮圖只保留在裝置上。查詢結果不會存入卡片、同步或分享給 AI。</p>
 <h3>草稿與離線副本</h3>
 <p>草稿可能包含內文、標題、連結、圖片、標籤、作者與摘要等。每個設定檔最多保留 20 份。儲存、捨棄或永久刪除卡片時會清除相應草稿。上次編輯已超過 30 天的草稿會在開啟該草稿或新增草稿時刪除。在「離線閱讀」中選擇儲存後，應用程式會直接從畫面上顯示的網站取得內文或圖片，不傳送 Cookie 或來源網頁資訊。重新載入圖片時會連線至一般顯示圖片時使用的來源網站。內文（最多前 5 萬字）或一張縮小的靜態圖片與相應網址會儲存在此裝置上。在卡片詳細資料中刪除副本或永久刪除卡片即可清除副本。草稿與副本不會同步、與 AI 分享或備份。</p>
 <h3>文字辨識</h3>
