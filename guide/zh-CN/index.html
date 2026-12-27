@@ -184,137 +184,102 @@
         </p>
       </article>
       <article id="use-cases" aria-label="按使用场景查看示例">
-        <p class="everyday-link">
-          <a href="../../styles/zh-CN/">手机与电脑之间的 7 种用法 <span aria-hidden="true">→</span></a>
-        </p>
-        <ul class="guide-examples">
-          <li>
-            <h2>找回看过的帖子</h2>
-            <p>
-              把 X
-              上介绍咖啡馆的帖子链接粘贴到网页版，在“我的笔记”中写下<strong>靠窗看书</strong>并保存。即使忘了店名，在同一列表里搜索“靠窗”也能找到这条帖子。
-            </p>
-            <a href="#social">用 Chrome 扩展保存点赞的帖子 <span aria-hidden="true">→</span></a>
-          </li>
-          <li>
-            <h2>周末再读文章</h2>
-            <p>
-              保存感兴趣的文章网址，在卡片详情中加入<strong>“稍后查看”</strong>。周末打开“看板”→“稍后查看”，就能从收集的文章中挑一篇来读。
-            </p>
-            <a href="#board">整理读完的文章，重温旧卡片 <span aria-hidden="true">→</span></a>
-          </li>
-          <li>
-            <h2>整理旅行资料</h2>
-            <p>
-              保存几家想去的咖啡馆，点击“添加笔记”，标题填“京都旅行”。用<strong>“关联卡片”</strong>选中一家咖啡馆并保存笔记。旅行时就能从笔记里的链接打开这家店的卡片。
-            </p>
-            <a href="#card-detail-open">从笔记打开并编辑关联的卡片 <span aria-hidden="true">→</span></a>
-          </li>
-        </ul>
-        <p>想让 AI 找出这些咖啡馆的共同点？请先<a href="#cloud-mcp">选择要共享的卡片</a>。</p>
-        <div id="quick-videos" role="group" aria-labelledby="video-heading">
-          <h2 id="video-heading">用视频了解四种用法</h2>
-          <p>每段视频 20 秒，含日文字幕，无声音。卡片和 AI 对话均为示例。</p>
-          <div class="example-videos">
-            <figure>
-              <a
-                class="example-play"
-                href="../examples/travel.mp4"
-                aria-labelledby="play-travel topic-travel"
-              >
-                <img src="../examples/travel.png" loading="lazy" width="270" height="480" alt="" />
-                <span id="play-travel"><span aria-hidden="true">▶</span> 播放</span>
-              </a>
-              <figcaption>
-                <h3 id="topic-travel">规划旅行</h3>
-                <p>把咖啡馆和散步路线的卡片关联到行程笔记。查看营业时间后，回到笔记里勾选已备好的物品。</p>
-              </figcaption>
-            </figure>
-            <figure>
-              <a
-                class="example-play"
-                href="../examples/research.mp4"
-                aria-labelledby="play-research topic-research"
-              >
-                <img src="../examples/research.png" loading="lazy" width="270" height="480" alt="" />
-                <span id="play-research"><span aria-hidden="true">▶</span> 播放</span>
-              </a>
-              <figcaption>
-                <h3 id="topic-research">找回技术文章</h3>
-                <p>搜索笔记中的“auto-fit”，找到介绍 CSS 的文章。经常看的文章可以置顶。</p>
-              </figcaption>
-            </figure>
-            <figure>
-              <a
-                class="example-play"
-                href="../examples/creative.mp4"
-                aria-labelledby="play-creative topic-creative"
-              >
-                <img src="../examples/creative.png" loading="lazy" width="270" height="480" alt="" />
-                <span id="play-creative"><span aria-hidden="true">▶</span> 播放</span>
-              </a>
-              <figcaption>
-                <h3 id="topic-creative">收集创作素材</h3>
-                <p>给图片添加“配色”标签，在同一张卡片上记下想用在封面上的天空粉和湖水蓝。</p>
-              </figcaption>
-            </figure>
-            <figure>
-              <a class="example-play" href="../examples/ai.mp4" aria-labelledby="play-ai topic-ai">
-                <img src="../examples/ai.png" loading="lazy" width="270" height="480" alt="" />
-                <span id="play-ai"><span aria-hidden="true">▶</span> 播放</span>
-              </a>
-              <figcaption>
-                <h3 id="topic-ai">和 AI 一起筹备读书会</h3>
-                <p>先确认只共享带有指定标签的阅览室和书架相关文章，再请 AI 推荐读书会的讨论话题。</p>
-              </figcaption>
-            </figure>
-            <figure>
-              <a
-                class="example-play"
-                href="../examples/journal.mp4"
-                aria-labelledby="play-journal topic-journal"
-                ><img src="../examples/journal.png" width="270" height="480" alt="" loading="lazy" /><span
-                  id="play-journal"
-                  ><span aria-hidden="true">▶</span> 播放</span
-                ></a
-              >
-              <figcaption>
-                <h3 id="topic-journal">今天的笔记与待办事项</h3>
-                <p>在手机上记下买面包的计划，同步后在电脑的看板上勾选。</p>
-              </figcaption>
-            </figure>
-            <figure>
-              <a
-                class="example-play"
-                href="../examples/bookmarks.mp4"
-                aria-labelledby="play-bookmarks topic-bookmarks"
-                ><img src="../examples/bookmarks.png" width="270" height="480" alt="" loading="lazy" /><span
-                  id="play-bookmarks"
-                  ><span aria-hidden="true">▶</span> 播放</span
-                ></a
-              >
-              <figcaption>
-                <h3 id="topic-bookmarks">搜索书签</h3>
-                <p>保存咖啡馆网页，然后在电脑的 Chrome 扩展中按 Alt+Shift+F 搜索“靠窗”。</p>
-              </figcaption>
-            </figure>
-            <figure>
-              <a
-                class="example-play"
-                href="../examples/reading.mp4"
-                aria-labelledby="play-reading topic-reading"
-                ><img src="../examples/reading.png" width="270" height="480" alt="" loading="lazy" /><span
-                  id="play-reading"
-                  ><span aria-hidden="true">▶</span> 播放</span
-                ></a
-              >
-              <figcaption>
-                <h3 id="topic-reading">稍后阅读</h3>
-                <p>在手机上把关于晚霞的文章加入稍后查看列表，再从电脑的看板打开。</p>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
+        <h2 id="video-heading">七种用法</h2>
+  <p>地铁上看到的长文，回家用电脑慢慢读。书桌前做好的攻略，到了目的地用手机看。从七种用法中，找到适合你的那一种。</p>
+  <nav class="style-choices" aria-labelledby="video-heading"><a href="#use-cases-journal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2M9 3v18M12 12l2 2 3-4"/></svg>日程手账</a><a href="#use-cases-collection"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3 12C-3 5 7 0 12 6 17 0 27 5 21 12Z"/></svg>个人收藏</a><a href="#use-cases-bookmarks"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16l-7-5Z"/></svg>书签</a><a href="#use-cases-knowledge"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1ZM12 5v15"/></svg>知识库</a><a href="#use-cases-reading"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0M12 7v5l4 2"/></svg>稍后阅读</a><a href="#use-cases-travel"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S4 14 4 10a8 8 0 1116 0c0 4-8 12-8 12ZM15 10a3 3 0 11-6 0 3 3 0 016 0"/></svg>旅行和购物</a><a href="#use-cases-ai"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4Q10 13 2 13q8 0 8 9 0-9 8-9-8 0-8-9ZM19 2v7m-3.5-3.5h7"/></svg>AI 的外部记忆</a></nav>
+  <div id="quick-videos"><article id="use-cases-journal" tabindex="-1" aria-labelledby="title-journal">
+    <div class="text"><div class="label" id="topic-journal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2M9 3v18M12 12l2 2 3-4"/></svg>日程手账</div>
+    <h2 id="title-journal">把一闪而过的想法记在今天。</h2>
+    <ol><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p>早上在地铁里，把“回家路上买面包”写进今天的待办清单。再加一句“周末想试着自己烤面包”。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>午休时打开看板的未完成事项，昨天忘买的东西也在里面。翻到上个月的笔记，还能想起那时在琢磨什么。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>买完一样就勾掉一样。在 Android 上，可以用主屏幕小组件查看今天的笔记或未完成事项。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=journal&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#checklist">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/journal.mp4" aria-labelledby="play-journal title-journal">
+      <img src="../../guide/examples/journal.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-journal">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-collection">下一种用法 · 个人收藏<span aria-hidden="true"> →</span></a>
+    </article>
+<article id="use-cases-collection" tabindex="-1" aria-labelledby="title-collection">
+    <div class="text"><div class="label" id="topic-creative"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3 12C-3 5 7 0 12 6 17 0 27 5 21 12Z"/></svg>个人收藏</div>
+    <h2 id="title-collection">找回曾经心动的那一抹晚霞。</h2>
+    <ol><li id="guide-use-cases-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p id="guide-use-cases-1-p1">看到晚霞插画和海边视频，随手保存链接，给它们都打上“配色”标签。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>用标签把不同平台的作品放在一起看。在喜欢的作品旁写下“封面想用天空的粉和湖水的蓝”。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>打开看板的重新发现。这里每天会从至少一周前保存的卡片中挑出几张，带你重温久违的作品。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=collection&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#social">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/creative.mp4" aria-labelledby="play-creative title-collection">
+      <img src="../../guide/examples/creative.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-creative">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-bookmarks">下一种用法 · 书签<span aria-hidden="true"> →</span></a>
+    </article>
+<article id="use-cases-bookmarks" tabindex="-1" aria-labelledby="title-bookmarks">
+    <div class="text"><div class="label" id="topic-bookmarks"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16l-7-5Z"/></svg>书签</div>
+    <h2 id="title-bookmarks">忘了店名，还记得“靠窗”。</h2>
+    <ol><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p>保存咖啡馆的网页，写下“靠窗的位置很安静，适合读书”。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>导入 Chrome 书签，以后右键就能保存。使用扩展时按 Alt+Shift+F，输入“靠窗”，从候选项里打开咖啡馆网页。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>到了车站，用同样的词搜索，打开网页查看营业时间和路线。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=bookmarks&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#quick-search">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/bookmarks.mp4" aria-labelledby="play-bookmarks title-bookmarks">
+      <img src="../../guide/examples/bookmarks.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-bookmarks">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-knowledge">下一种用法 · 知识库<span aria-hidden="true"> →</span></a>
+    </article>
+<article id="use-cases-knowledge" tabindex="-1" aria-labelledby="title-knowledge">
+    <div class="text"><div class="label" id="topic-research"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1ZM12 5v15"/></svg>知识库</div>
+    <h2 id="title-knowledge">把上次学到的知识用在下个项目里。</h2>
+    <ol><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p>路上看到一篇用 CSS 自动排列照片的文章，保存时顺手记下疑问“列数是怎么变化的？”</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>用 Markdown 写下试过的代码和结果，关联参考文章的卡片，再用内部链接连到以前的布局笔记。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>开会时聊到这个问题，搜索“auto-fit”，从自己的实验记录就能找到原文。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=knowledge&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#note-links">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/research.mp4" aria-labelledby="play-research title-knowledge">
+      <img src="../../guide/examples/research.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-research">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-reading">下一种用法 · 稍后阅读<span aria-hidden="true"> →</span></a>
+    </article>
+<article id="use-cases-reading" tabindex="-1" aria-labelledby="title-reading">
+    <div class="text"><div class="label" id="topic-reading"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0M12 7v5l4 2"/></svg>稍后阅读</div>
+    <h2 id="title-reading">忙碌的早晨，留一点给周末。</h2>
+    <ol><li id="guide-use-cases-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p id="guide-use-cases-2-p1">快下车时看到一篇长访谈。保存链接，在卡片详情中加入稍后查看列表。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>周末打开看板里的列表慢慢读，把喜欢的段落和感想留在同一张卡片里。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>等朋友时重温自己的感想。如果卡片已保存文章正文，离线时也能阅读这份正文。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=reading&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#board">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/reading.mp4" aria-labelledby="play-reading title-reading">
+      <img src="../../guide/examples/reading.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-reading">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-travel">下一种用法 · 旅行和购物<span aria-hidden="true"> →</span></a>
+    </article>
+<article id="use-cases-travel" tabindex="-1" aria-labelledby="title-travel">
+    <div class="text"><div class="label" id="topic-travel"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S4 14 4 10a8 8 0 1116 0c0 4-8 12-8 12ZM15 10a3 3 0 11-6 0 3 3 0 016 0"/></svg>旅行和购物</div>
+    <h2 id="title-travel">把“有空去看看”变成周末计划。</h2>
+    <ol><li id="guide-use-cases-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p id="guide-use-cases-3-p1">给朋友推荐的咖啡馆和散步路线打上“京都”标签，也记下想买的东西。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>把两张卡片关联到行程笔记。对照营业时间安排顺序，再列一张行李清单。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>到了京都，从行程打开咖啡馆页面。买到伴手礼，就在购物清单上打勾。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=travel&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#card-detail-open">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/travel.mp4" aria-labelledby="play-travel title-travel">
+      <img src="../../guide/examples/travel.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-travel">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-ai">下一种用法 · AI 的外部记忆<span aria-hidden="true"> →</span></a>
+    </article>
+<article id="use-cases-ai" tabindex="-1" aria-labelledby="title-ai">
+    <div class="text"><div class="label" id="topic-ai"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4Q10 13 2 13q8 0 8 9 0-9 8-9-8 0-8-9ZM19 2v7m-3.5-3.5h7"/></svg>AI 的外部记忆</div>
+    <h2 id="title-ai">用自己的话说出喜欢的理由。</h2>
+    <ol><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>出门在外 · 手机</h3><p>收集书架照片和介绍小图书馆的文章。只给想在读书会上讨论的卡片打上专用标签。</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM12 17v4m-4 0h8"/></svg><h3>坐在桌前 · 电脑</h3><p>选择并确认共享范围，连接 AI 后问“这些地方有哪些共同的魅力？请为读书会想三个话题。”</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><h3>再次出门 · 手机</h3><p>把喜欢的建议记下来带到读书会，结束后补上新点子。仅开启普通同步不会向 AI 共享内容。</p></li></ol>
+    <div class="actions"><a class="cta" href="../../index.html?demo=1&amp;style=ai&amp;lang=zh-CN">亲手试试<span aria-hidden="true"> →</span></a>
+    <a class="learn" href="#cloud-mcp">查看操作步骤<span aria-hidden="true"> →</span></a></div></div>
+    <figure><div class="screen">
+      <a class="example-play" href="../../guide/examples/ai.mp4" aria-labelledby="play-ai title-ai">
+      <img src="../../guide/examples/ai.png" loading="lazy" alt="" width="270" height="480"/>
+      <span aria-hidden="true">▶</span></a>
+    </div><figcaption id="play-ai">播放 20 秒短片</figcaption></figure>
+    <a class="next" href="#use-cases-journal">下一种用法 · 日程手账<span aria-hidden="true"> →</span></a>
+    </article></div>
+  <p class="style-sync">要在手机和电脑上使用同一个收藏库，请在两端连接同一 Google Drive 或 Dropbox 账号并完成同步。只在一台设备上使用时可以不同步。 <a href="#sync">如何同步<span aria-hidden="true"> →</span></a></p>
+  <p>短片无声，配有日文字幕。演示使用虚构数据，不会同步或向 AI 发送内容。</p>
       </article>
       <div class="layout">
         <nav id="contents" aria-label="本页目录">
